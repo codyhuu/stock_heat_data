@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-01T19:56:35+00:00`
+- 抓取时间：`2026-12-01T21:23:27+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 593 | 1847 | 1 | 476 | 0 | +117 | 24.6% |
-| 2 | SPY | SPDR S&P 500 ETF Trust | 271 | 607 | 2 | 194 | 0 | +77 | 39.7% |
-| 3 | QQQ | Invesco QQQ ETF | 150 | 280 | 5 | 81 | +2 | +69 | 85.2% |
-| 4 | BE | Bloom Energy | 123 | 540 | 114 | 3 | +110 | +120 | 4000.0% |
-| 5 | MU | Micron Technology | 112 | 262 | 4 | 100 | -1 | +12 | 12.0% |
-| 6 | SPCX | SpaceX | 68 | 133 | 6 | 64 | 0 | +4 | 6.2% |
-| 7 | SNDK | Sandisk | 67 | 234 | 8 | 53 | +1 | +14 | 26.4% |
-| 8 | AMD | AMD | 65 | 206 | 7 | 47 | -1 | +18 | 38.3% |
-| 9 | GOOG | Alphabet (Google) | 63 | 162 | 12 | 61 | +3 | +2 | 3.3% |
-| 10 | GOOGL | Alphabet (Google) | 63 | 169 | 11 | 65 | +1 | -2 | -3.1% |
-| 11 | TSLA | Tesla | 55 | 63 | 3 | 105 | -8 | -50 | -47.6% |
-| 12 | MSFT | Microsoft | 54 | 112 | 32 | 12 | +20 | +42 | 350.0% |
-| 13 | ET | Energy Transfer Partners | 52 | 304 | 18 | 28 | +5 | +24 | 85.7% |
-| 14 | NBIS | Nebius Group | 50 | 108 | 9 | 45 | -5 | +5 | 11.1% |
-| 15 | AAPL | Apple | 48 | 121 | 13 | 46 | -2 | +2 | 4.3% |
-| 16 | AMZN | Amazon | 46 | 114 | 24 | 16 | +8 | +30 | 187.5% |
-| 17 | DTE | DTE Energy | 46 | 469 | 10 | 49 | -7 | -3 | -6.1% |
-| 18 | CBRS | Cerebras Systems | 43 | 63 | 594 | 1 | +576 | +42 | 4200.0% |
-| 19 | AM | Antero Midstream | 42 | 273 | 14 | 28 | -5 | +14 | 50.0% |
-| 20 | MRVL | Marvell Technology Group | 34 | 62 | 48 | 7 | +28 | +27 | 385.7% |
+| 1 | NVDA | NVIDIA | 555 | 1868 | 1 | 499 | 0 | +56 | 11.2% |
+| 2 | SPY | SPDR S&P 500 ETF Trust | 276 | 601 | 2 | 214 | 0 | +62 | 29.0% |
+| 3 | QQQ | Invesco QQQ ETF | 146 | 272 | 5 | 94 | +2 | +52 | 55.3% |
+| 4 | MU | Micron Technology | 121 | 314 | 4 | 103 | 0 | +18 | 17.5% |
+| 5 | BE | Bloom Energy | 105 | 492 | 123 | 3 | +118 | +102 | 3400.0% |
+| 6 | MRVL | Marvell Technology Group | 95 | 191 | 49 | 7 | +43 | +88 | 1257.1% |
+| 7 | AMD | AMD | 73 | 235 | 10 | 47 | +3 | +26 | 55.3% |
+| 8 | SPCX | SpaceX | 67 | 105 | 6 | 62 | -2 | +5 | 8.1% |
+| 9 | SNDK | Sandisk | 65 | 186 | 9 | 57 | 0 | +8 | 14.0% |
+| 10 | ET | Energy Transfer Partners | 62 | 310 | 16 | 31 | +6 | +31 | 100.0% |
+| 11 | TSLA | Tesla | 59 | 66 | 3 | 110 | -8 | -51 | -46.4% |
+| 12 | GOOGL | Alphabet (Google) | 59 | 161 | 7 | 72 | -5 | -13 | -18.1% |
+| 13 | GOOG | Alphabet (Google) | 56 | 162 | 8 | 69 | -5 | -13 | -18.8% |
+| 14 | MSFT | Microsoft | 55 | 134 | 30 | 14 | +16 | +41 | 292.9% |
+| 15 | AM | Antero Midstream | 50 | 282 | 14 | 27 | -1 | +23 | 85.2% |
+| 16 | DTE | DTE Energy | 49 | 115 | 11 | 48 | -5 | +1 | 2.1% |
+| 17 | AMZN | Amazon | 47 | 423 | 27 | 20 | +10 | +27 | 135.0% |
+| 18 | NBIS | Nebius Group | 47 | 105 | 12 | 47 | -6 | 0 | 0.0% |
+| 19 | CBRS | Cerebras Systems | 43 | 65 | 606 | 1 | +587 | +42 | 4200.0% |
+| 20 | AAPL | Apple | 39 | 122 | 13 | 48 | -7 | -9 | -18.8% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 18 | CBRS | Cerebras Systems | 43 | 63 | 594 | 1 | +576 | +42 | 4200.0% |
-| 4 | BE | Bloom Energy | 123 | 540 | 114 | 3 | +110 | +120 | 4000.0% |
-| 27 | DC | Dakota Gold | 24 | 108 | 123 | 1 | +96 | +23 | 2300.0% |
-| 33 | MSS | Maison Solutions | 18 | 3 | 565 | 1 | +532 | +17 | 1700.0% |
-| 22 | NYT | New York Times | 30 | 77 | 272 | 2 | +250 | +28 | 1400.0% |
-| 40 | EU | enCore Energy | 13 | 29 | 545 | 1 | +505 | +12 | 1200.0% |
-| 41 | USO | United States Commodity Funds LLC - United States Oil Fund | 11 | 20 | 364 | 1 | +323 | +10 | 1000.0% |
-| 48 | IWM | BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000 | 9 | 13 | 408 | 1 | +360 | +8 | 800.0% |
-| 34 | CIA | Citizens Inc | 17 | 132 | 473 | 2 | +439 | +15 | 750.0% |
-| 57 | PR | Permian Resources | 8 | 37 | 539 | 1 | +482 | +7 | 700.0% |
-| 66 | UBS | UBS | 7 | 11 | 284 | 1 | +218 | +6 | 600.0% |
-| 72 | MA | Mastercard | 6 | 48 | 78 | 1 | +6 | +5 | 500.0% |
-| 79 | HBM | Hudbay Minerals | 6 | 22 | 322 | 1 | +243 | +5 | 500.0% |
-| 44 | SMA | SmartStop Self Storage REIT | 11 | 11 | 129 | 2 | +85 | +9 | 450.0% |
-| 87 | REAL | The RealReal | 5 | 13 | 227 | 1 | +140 | +4 | 400.0% |
-| 89 | CFA | Victory Portfolios II - VictoryShares US 500 Volatility Wtd ETF | 5 | 5 | 390 | 1 | +301 | +4 | 400.0% |
-| 92 | CRDO | Credo Technology | 5 | 5 | 511 | 1 | +419 | +4 | 400.0% |
-| 94 | WAY | Waystar | 5 | 10 | 576 | 1 | +482 | +4 | 400.0% |
-| 20 | MRVL | Marvell Technology Group | 34 | 62 | 48 | 7 | +28 | +27 | 385.7% |
-| 28 | HOOD | Robinhood | 23 | 260 | 74 | 5 | +46 | +18 | 360.0% |
+| 19 | CBRS | Cerebras Systems | 43 | 65 | 606 | 1 | +587 | +42 | 4200.0% |
+| 5 | BE | Bloom Energy | 105 | 492 | 123 | 3 | +118 | +102 | 3400.0% |
+| 23 | CRDO | Credo Technology | 32 | 48 | 520 | 1 | +497 | +31 | 3100.0% |
+| 30 | MSS | Maison Solutions | 19 | -7 | 576 | 1 | +546 | +18 | 1800.0% |
+| 21 | NYT | New York Times | 34 | 93 | 121 | 2 | +100 | +32 | 1600.0% |
+| 6 | MRVL | Marvell Technology Group | 95 | 191 | 49 | 7 | +43 | +88 | 1257.1% |
+| 25 | DC | Dakota Gold | 24 | 97 | 548 | 2 | +523 | +22 | 1100.0% |
+| 43 | USO | United States Commodity Funds LLC - United States Oil Fund | 11 | 20 | 380 | 1 | +337 | +10 | 1000.0% |
+| 45 | PR | Permian Resources | 10 | 40 | 547 | 1 | +502 | +9 | 900.0% |
+| 33 | CIA | Citizens Inc | 18 | 148 | 483 | 2 | +450 | +16 | 800.0% |
+| 49 | JPM | JPMorgan Chase | 9 | 428 | 93 | 1 | +44 | +8 | 800.0% |
+| 69 | UBS | UBS | 7 | 11 | 291 | 1 | +222 | +6 | 600.0% |
+| 81 | HBM | Hudbay Minerals | 6 | 31 | 331 | 1 | +250 | +5 | 500.0% |
+| 35 | RBRK | Rubrik | 16 | 38 | 95 | 3 | +60 | +13 | 433.3% |
+| 85 | REAL | The RealReal | 5 | 13 | 234 | 1 | +149 | +4 | 400.0% |
+| 90 | CFA | Victory Portfolios II - VictoryShares US 500 Volatility Wtd ETF | 5 | 5 | 394 | 1 | +304 | +4 | 400.0% |
+| 28 | HOOD | Robinhood | 21 | 271 | 84 | 5 | +56 | +16 | 320.0% |
+| 58 | SNOW | Snowflake | 8 | 12 | 126 | 2 | +68 | +6 | 300.0% |
+| 60 | IWM | BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000 | 8 | 11 | 415 | 2 | +355 | +6 | 300.0% |
+| 94 | MA | Mastercard | 4 | 8 | 139 | 1 | +45 | +3 | 300.0% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 18 | CBRS | Cerebras Systems | 43 | 63 | 594 | 1 | +576 | +42 | 4200.0% |
-| 33 | MSS | Maison Solutions | 18 | 3 | 565 | 1 | +532 | +17 | 1700.0% |
-| 40 | EU | enCore Energy | 13 | 29 | 545 | 1 | +505 | +12 | 1200.0% |
-| 57 | PR | Permian Resources | 8 | 37 | 539 | 1 | +482 | +7 | 700.0% |
-| 94 | WAY | Waystar | 5 | 10 | 576 | 1 | +482 | +4 | 400.0% |
-| 83 | LUNR | Intuitive Machines | 6 | 9 | 563 | - | +480 | - | - |
-| 43 | CD | Chindata | 11 | 17 | 509 | 7 | +466 | +4 | 57.1% |
-| 34 | CIA | Citizens Inc | 17 | 132 | 473 | 2 | +439 | +15 | 750.0% |
-| 92 | CRDO | Credo Technology | 5 | 5 | 511 | 1 | +419 | +4 | 400.0% |
-| 48 | IWM | BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000 | 9 | 13 | 408 | 1 | +360 | +8 | 800.0% |
-| 81 | SOXS | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share | 6 | 7 | 422 | 3 | +341 | +3 | 100.0% |
-| 41 | USO | United States Commodity Funds LLC - United States Oil Fund | 11 | 20 | 364 | 1 | +323 | +10 | 1000.0% |
-| 47 | PLTR | Palantir | 9 | 13 | 355 | 5 | +308 | +4 | 80.0% |
-| 89 | CFA | Victory Portfolios II - VictoryShares US 500 Volatility Wtd ETF | 5 | 5 | 390 | 1 | +301 | +4 | 400.0% |
-| 88 | SNOW | Snowflake | 5 | 9 | 354 | 2 | +266 | +3 | 150.0% |
-| 22 | NYT | New York Times | 30 | 77 | 272 | 2 | +250 | +28 | 1400.0% |
-| 79 | HBM | Hudbay Minerals | 6 | 22 | 322 | 1 | +243 | +5 | 500.0% |
-| 51 | HR | Healthcare Realty | 8 | 87 | 269 | 3 | +218 | +5 | 166.7% |
-| 66 | UBS | UBS | 7 | 11 | 284 | 1 | +218 | +6 | 600.0% |
-| 99 | SD | SandRidge Energy | 4 | 10 | 278 | 1 | +179 | +3 | 300.0% |
+| 19 | CBRS | Cerebras Systems | 43 | 65 | 606 | 1 | +587 | +42 | 4200.0% |
+| 30 | MSS | Maison Solutions | 19 | -7 | 576 | 1 | +546 | +18 | 1800.0% |
+| 25 | DC | Dakota Gold | 24 | 97 | 548 | 2 | +523 | +22 | 1100.0% |
+| 46 | EU | enCore Energy | 10 | 24 | 555 | 4 | +509 | +6 | 150.0% |
+| 45 | PR | Permian Resources | 10 | 40 | 547 | 1 | +502 | +9 | 900.0% |
+| 23 | CRDO | Credo Technology | 32 | 48 | 520 | 1 | +497 | +31 | 3100.0% |
+| 83 | LUNR | Intuitive Machines | 6 | 10 | 574 | - | +491 | - | - |
+| 33 | CIA | Citizens Inc | 18 | 148 | 483 | 2 | +450 | +16 | 800.0% |
+| 76 | CD | Chindata | 7 | 8 | 518 | 7 | +442 | 0 | 0.0% |
+| 60 | IWM | BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000 | 8 | 11 | 415 | 2 | +355 | +6 | 300.0% |
+| 43 | USO | United States Commodity Funds LLC - United States Oil Fund | 11 | 20 | 380 | 1 | +337 | +10 | 1000.0% |
+| 90 | CFA | Victory Portfolios II - VictoryShares US 500 Volatility Wtd ETF | 5 | 5 | 394 | 1 | +304 | +4 | 400.0% |
+| 81 | HBM | Hudbay Minerals | 6 | 31 | 331 | 1 | +250 | +5 | 500.0% |
+| 69 | UBS | UBS | 7 | 11 | 291 | 1 | +222 | +6 | 600.0% |
+| 100 | SD | SandRidge Energy | 4 | 10 | 285 | 1 | +185 | +3 | 300.0% |
+| 99 | PINS | Pinterest | 4 | 4 | 280 | 1 | +181 | +3 | 300.0% |
+| 85 | REAL | The RealReal | 5 | 13 | 234 | 1 | +149 | +4 | 400.0% |
+| 5 | BE | Bloom Energy | 105 | 492 | 123 | 3 | +118 | +102 | 3400.0% |
+| 21 | NYT | New York Times | 34 | 93 | 121 | 2 | +100 | +32 | 1600.0% |
+| 47 | SMA | SmartStop Self Storage REIT | 10 | 10 | 136 | 3 | +89 | +7 | 233.3% |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,43 +87,45 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 18 | CBRS | Cerebras Systems | 43 | 63 | 594 | 1 | +576 | +42 | 4200.0% |
-| 4 | BE | Bloom Energy | 123 | 540 | 114 | 3 | +110 | +120 | 4000.0% |
-| 27 | DC | Dakota Gold | 24 | 108 | 123 | 1 | +96 | +23 | 2300.0% |
-| 33 | MSS | Maison Solutions | 18 | 3 | 565 | 1 | +532 | +17 | 1700.0% |
-| 22 | NYT | New York Times | 30 | 77 | 272 | 2 | +250 | +28 | 1400.0% |
-| 40 | EU | enCore Energy | 13 | 29 | 545 | 1 | +505 | +12 | 1200.0% |
-| 41 | USO | United States Commodity Funds LLC - United States Oil Fund | 11 | 20 | 364 | 1 | +323 | +10 | 1000.0% |
-| 48 | IWM | BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000 | 9 | 13 | 408 | 1 | +360 | +8 | 800.0% |
-| 34 | CIA | Citizens Inc | 17 | 132 | 473 | 2 | +439 | +15 | 750.0% |
-| 57 | PR | Permian Resources | 8 | 37 | 539 | 1 | +482 | +7 | 700.0% |
-| 66 | UBS | UBS | 7 | 11 | 284 | 1 | +218 | +6 | 600.0% |
-| 72 | MA | Mastercard | 6 | 48 | 78 | 1 | +6 | +5 | 500.0% |
-| 79 | HBM | Hudbay Minerals | 6 | 22 | 322 | 1 | +243 | +5 | 500.0% |
-| 44 | SMA | SmartStop Self Storage REIT | 11 | 11 | 129 | 2 | +85 | +9 | 450.0% |
-| 87 | REAL | The RealReal | 5 | 13 | 227 | 1 | +140 | +4 | 400.0% |
-| 89 | CFA | Victory Portfolios II - VictoryShares US 500 Volatility Wtd ETF | 5 | 5 | 390 | 1 | +301 | +4 | 400.0% |
-| 92 | CRDO | Credo Technology | 5 | 5 | 511 | 1 | +419 | +4 | 400.0% |
-| 94 | WAY | Waystar | 5 | 10 | 576 | 1 | +482 | +4 | 400.0% |
-| 20 | MRVL | Marvell Technology Group | 34 | 62 | 48 | 7 | +28 | +27 | 385.7% |
-| 28 | HOOD | Robinhood | 23 | 260 | 74 | 5 | +46 | +18 | 360.0% |
-| 12 | MSFT | Microsoft | 54 | 112 | 32 | 12 | +20 | +42 | 350.0% |
-| 46 | JPM | JPMorgan Chase | 9 | 412 | 105 | 2 | +59 | +7 | 350.0% |
-| 23 | INTC | Intel | 26 | 61 | 79 | 6 | +56 | +20 | 333.3% |
-| 54 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 8 | 21 | 118 | 2 | +64 | +6 | 300.0% |
-| 96 | ADBE | Adobe | 4 | 5 | 137 | 1 | +41 | +3 | 300.0% |
-| 97 | GE | General Electric | 4 | 10 | 171 | 1 | +74 | +3 | 300.0% |
-| 99 | SD | SandRidge Energy | 4 | 10 | 278 | 1 | +179 | +3 | 300.0% |
-| 59 | NFLX | Netflix | 7 | 11 | 138 | 2 | +79 | +5 | 250.0% |
-| 68 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 7 | 42 | 72 | 2 | +4 | +5 | 250.0% |
-| 29 | IQ | iQIYI | 19 | 63 | 49 | 6 | +20 | +13 | 216.7% |
-| 16 | AMZN | Amazon | 46 | 114 | 24 | 16 | +8 | +30 | 187.5% |
-| 37 | SLS | Sellas Life Sciences | 14 | 26 | 73 | 5 | +36 | +9 | 180.0% |
-| 51 | HR | Healthcare Realty | 8 | 87 | 269 | 3 | +218 | +5 | 166.7% |
-| 85 | GS | Goldman Sachs | 5 | 435 | 172 | 2 | +87 | +3 | 150.0% |
-| 88 | SNOW | Snowflake | 5 | 9 | 354 | 2 | +266 | +3 | 150.0% |
-| 35 | META | Meta Platforms (Facebook) | 16 | 52 | 46 | 8 | +11 | +8 | 100.0% |
-| 75 | GL | Globe Life | 6 | 8 | 81 | 3 | +6 | +3 | 100.0% |
-| 76 | IP | International Paper | 6 | 23 | 103 | 3 | +27 | +3 | 100.0% |
-| 78 | MRNA | Moderna | 6 | 8 | 109 | 3 | +31 | +3 | 100.0% |
-| 81 | SOXS | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share | 6 | 7 | 422 | 3 | +341 | +3 | 100.0% |
+| 19 | CBRS | Cerebras Systems | 43 | 65 | 606 | 1 | +587 | +42 | 4200.0% |
+| 5 | BE | Bloom Energy | 105 | 492 | 123 | 3 | +118 | +102 | 3400.0% |
+| 23 | CRDO | Credo Technology | 32 | 48 | 520 | 1 | +497 | +31 | 3100.0% |
+| 30 | MSS | Maison Solutions | 19 | -7 | 576 | 1 | +546 | +18 | 1800.0% |
+| 21 | NYT | New York Times | 34 | 93 | 121 | 2 | +100 | +32 | 1600.0% |
+| 6 | MRVL | Marvell Technology Group | 95 | 191 | 49 | 7 | +43 | +88 | 1257.1% |
+| 25 | DC | Dakota Gold | 24 | 97 | 548 | 2 | +523 | +22 | 1100.0% |
+| 43 | USO | United States Commodity Funds LLC - United States Oil Fund | 11 | 20 | 380 | 1 | +337 | +10 | 1000.0% |
+| 45 | PR | Permian Resources | 10 | 40 | 547 | 1 | +502 | +9 | 900.0% |
+| 33 | CIA | Citizens Inc | 18 | 148 | 483 | 2 | +450 | +16 | 800.0% |
+| 49 | JPM | JPMorgan Chase | 9 | 428 | 93 | 1 | +44 | +8 | 800.0% |
+| 69 | UBS | UBS | 7 | 11 | 291 | 1 | +222 | +6 | 600.0% |
+| 81 | HBM | Hudbay Minerals | 6 | 31 | 331 | 1 | +250 | +5 | 500.0% |
+| 35 | RBRK | Rubrik | 16 | 38 | 95 | 3 | +60 | +13 | 433.3% |
+| 85 | REAL | The RealReal | 5 | 13 | 234 | 1 | +149 | +4 | 400.0% |
+| 90 | CFA | Victory Portfolios II - VictoryShares US 500 Volatility Wtd ETF | 5 | 5 | 394 | 1 | +304 | +4 | 400.0% |
+| 28 | HOOD | Robinhood | 21 | 271 | 84 | 5 | +56 | +16 | 320.0% |
+| 58 | SNOW | Snowflake | 8 | 12 | 126 | 2 | +68 | +6 | 300.0% |
+| 60 | IWM | BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000 | 8 | 11 | 415 | 2 | +355 | +6 | 300.0% |
+| 94 | MA | Mastercard | 4 | 8 | 139 | 1 | +45 | +3 | 300.0% |
+| 95 | ADBE | Adobe | 4 | 5 | 144 | 1 | +49 | +3 | 300.0% |
+| 96 | GE | General Electric | 4 | 10 | 178 | 1 | +82 | +3 | 300.0% |
+| 99 | PINS | Pinterest | 4 | 4 | 280 | 1 | +181 | +3 | 300.0% |
+| 100 | SD | SandRidge Energy | 4 | 10 | 285 | 1 | +185 | +3 | 300.0% |
+| 14 | MSFT | Microsoft | 55 | 134 | 30 | 14 | +16 | +41 | 292.9% |
+| 71 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 7 | 44 | 128 | 2 | +57 | +5 | 250.0% |
+| 47 | SMA | SmartStop Self Storage REIT | 10 | 10 | 136 | 3 | +89 | +7 | 233.3% |
+| 31 | IQ | iQIYI | 18 | 67 | 57 | 6 | +26 | +12 | 200.0% |
+| 78 | NFLX | Netflix | 6 | 7 | 112 | 2 | +34 | +4 | 200.0% |
+| 37 | SLS | Sellas Life Sciences | 14 | 26 | 74 | 5 | +37 | +9 | 180.0% |
+| 64 | DJT | Trump Media & Technology Group | 8 | 36 | 105 | 3 | +41 | +5 | 166.7% |
+| 27 | INTC | Intel | 21 | 22 | 55 | 8 | +28 | +13 | 162.5% |
+| 46 | EU | enCore Energy | 10 | 24 | 555 | 4 | +509 | +6 | 150.0% |
+| 84 | GS | Goldman Sachs | 5 | 452 | 115 | 2 | +31 | +3 | 150.0% |
+| 17 | AMZN | Amazon | 47 | 423 | 27 | 20 | +10 | +27 | 135.0% |
+| 73 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 7 | 18 | 130 | 3 | +57 | +4 | 133.3% |
+| 50 | PLTR | Palantir | 9 | 13 | 71 | 4 | +21 | +5 | 125.0% |
+| 40 | RKLB | Rocket Lab USA | 13 | 26 | 65 | 6 | +25 | +7 | 116.7% |
+| 10 | ET | Energy Transfer Partners | 62 | 310 | 16 | 31 | +6 | +31 | 100.0% |
+| 57 | HR | Healthcare Realty | 8 | 87 | 120 | 4 | +63 | +4 | 100.0% |
+| 79 | GL | Globe Life | 6 | 8 | 91 | 3 | +12 | +3 | 100.0% |
+| 82 | SOXS | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share | 6 | 7 | 102 | 3 | +20 | +3 | 100.0% |
