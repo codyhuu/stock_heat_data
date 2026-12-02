@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-02T22:47:31+00:00`
+- 抓取时间：`2026-12-02T23:23:33+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 459 | 1484 | 1 | 556 | 0 | -97 | -17.4% |
-| 2 | SPY | SPDR S&P 500 ETF Trust | 277 | 776 | 2 | 269 | 0 | +8 | 3.0% |
-| 3 | GOAT | VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat | 138 | 17629 | 125 | 4 | +122 | +134 | 3350.0% |
-| 4 | QQQ | Invesco QQQ ETF | 116 | 184 | 3 | 145 | -1 | -29 | -20.0% |
-| 5 | MU | Micron Technology | 114 | 237 | 5 | 125 | 0 | -11 | -8.8% |
-| 6 | DTE | DTE Energy | 84 | 720 | 16 | 50 | +10 | +34 | 68.0% |
-| 7 | CRM | Salesforce | 70 | 189 | 269 | 1 | +262 | +69 | 6900.0% |
-| 8 | MRVL | Marvell Technology Group | 64 | 157 | 21 | 126 | +13 | -62 | -49.2% |
-| 9 | WB | Weibo | 62 | 245 | 291 | 1 | +282 | +61 | 6100.0% |
-| 10 | GOOGL | Alphabet (Google) | 61 | 136 | 10 | 58 | 0 | +3 | 5.2% |
-| 11 | SNOW | Snowflake | 54 | 114 | 85 | 8 | +74 | +46 | 575.0% |
-| 12 | OG | Onion Global | 47 | 1419 | 629 | 1 | +617 | +46 | 4600.0% |
-| 13 | AMD | AMD | 44 | 98 | 9 | 70 | -4 | -26 | -37.1% |
-| 14 | GOOG | Alphabet (Google) | 37 | 78 | 7 | 57 | -7 | -20 | -35.1% |
-| 15 | TSLA | Tesla | 37 | 152 | 11 | 58 | -4 | -21 | -36.2% |
-| 16 | SNDK | Sandisk | 37 | 107 | 8 | 67 | -8 | -30 | -44.8% |
-| 17 | VOO | Vanguard S&P 500 ETF | 34 | 134 | 37 | 18 | +20 | +16 | 88.9% |
-| 18 | PR | Permian Resources | 34 | 1645 | 52 | 10 | +34 | +24 | 240.0% |
-| 19 | AMZN | Amazon | 32 | 61 | 17 | 48 | -2 | -16 | -33.3% |
-| 20 | MSFT | Microsoft | 28 | 45 | 13 | 53 | -7 | -25 | -47.2% |
+| 1 | NVDA | NVIDIA | 473 | 1568 | 1 | 549 | 0 | -76 | -13.8% |
+| 2 | SPY | SPDR S&P 500 ETF Trust | 276 | 687 | 2 | 271 | 0 | +5 | 1.8% |
+| 3 | MU | Micron Technology | 116 | 244 | 5 | 127 | +2 | -11 | -8.7% |
+| 4 | QQQ | Invesco QQQ ETF | 111 | 178 | 3 | 145 | -1 | -34 | -23.4% |
+| 5 | GOAT | VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat | 109 | 15678 | 108 | 4 | +103 | +105 | 2625.0% |
+| 6 | DTE | DTE Energy | 84 | 726 | 16 | 49 | +10 | +35 | 71.4% |
+| 7 | CRM | Salesforce | 73 | 198 | 269 | 1 | +262 | +72 | 7200.0% |
+| 8 | GOOGL | Alphabet (Google) | 62 | 140 | 10 | 56 | +2 | +6 | 10.7% |
+| 9 | SNOW | Snowflake | 56 | 124 | 88 | 9 | +79 | +47 | 522.2% |
+| 10 | MRVL | Marvell Technology Group | 55 | 137 | 20 | 143 | +10 | -88 | -61.5% |
+| 11 | WB | Weibo | 53 | 208 | 292 | 1 | +281 | +52 | 5200.0% |
+| 12 | AMD | AMD | 43 | 97 | 8 | 72 | -4 | -29 | -40.3% |
+| 13 | GOOG | Alphabet (Google) | 37 | 79 | 9 | 57 | -4 | -20 | -35.1% |
+| 14 | TSLA | Tesla | 37 | 155 | 11 | 58 | -3 | -21 | -36.2% |
+| 15 | OG | Onion Global | 37 | 213 | 634 | 2 | +619 | +35 | 1750.0% |
+| 16 | SNDK | Sandisk | 37 | 113 | 7 | 68 | -9 | -31 | -45.6% |
+| 17 | PR | Permian Resources | 34 | 1879 | 61 | 10 | +44 | +24 | 240.0% |
+| 18 | VOO | Vanguard S&P 500 ETF | 33 | 139 | 32 | 19 | +14 | +14 | 73.7% |
+| 19 | AMZN | Amazon | 31 | 59 | 17 | 49 | -2 | -18 | -36.7% |
+| 20 | MSFT | Microsoft | 28 | 42 | 12 | 52 | -8 | -24 | -46.2% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 7 | CRM | Salesforce | 70 | 189 | 269 | 1 | +262 | +69 | 6900.0% |
-| 9 | WB | Weibo | 62 | 245 | 291 | 1 | +282 | +61 | 6100.0% |
-| 12 | OG | Onion Global | 47 | 1419 | 629 | 1 | +617 | +46 | 4600.0% |
-| 3 | GOAT | VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat | 138 | 17629 | 125 | 4 | +122 | +134 | 3350.0% |
-| 36 | MCD | McDonald | 13 | 93 | 197 | 1 | +161 | +12 | 1200.0% |
+| 7 | CRM | Salesforce | 73 | 198 | 269 | 1 | +262 | +72 | 7200.0% |
+| 11 | WB | Weibo | 53 | 208 | 292 | 1 | +281 | +52 | 5200.0% |
+| 5 | GOAT | VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat | 109 | 15678 | 108 | 4 | +103 | +105 | 2625.0% |
+| 15 | OG | Onion Global | 37 | 213 | 634 | 2 | +619 | +35 | 1750.0% |
 | 37 | BYND | Beyond Meat | 13 | 21 | 366 | 1 | +329 | +12 | 1200.0% |
-| 41 | ALAB | Astera Labs | 12 | 13 | 716 | 1 | +675 | +11 | 1100.0% |
-| 52 | UPRO | ProShares Trust - ProShares UltraPro S&P 500 ETF | 10 | 9 | 539 | 1 | +487 | +9 | 900.0% |
-| 68 | LOT | Lotus Technology | 8 | 23 | 693 | 1 | +625 | +7 | 700.0% |
-| 74 | VGAS | Verde Clean Fuels | 7 | 16 | 696 | 1 | +622 | +6 | 600.0% |
-| 75 | UMAC | Unusual Machines | 7 | 8 | 692 | 1 | +617 | +6 | 600.0% |
-| 11 | SNOW | Snowflake | 54 | 114 | 85 | 8 | +74 | +46 | 575.0% |
-| 80 | ADP | Automatic Data Processing | 6 | 24 | 216 | 1 | +136 | +5 | 500.0% |
-| 83 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 6 | 10 | 464 | 1 | +381 | +5 | 500.0% |
-| 84 | BIS | ProShares Trust - ProShares UltraShort Nasdaq Biotechnology | 6 | 16 | 524 | 1 | +440 | +5 | 500.0% |
-| 91 | DB | Deutsche Bank | 5 | 7 | 286 | 1 | +195 | +4 | 400.0% |
-| 97 | RSP | Invesco Capital Management LLC - Invesco S&P 500 Equal Weight ETF | 5 | 14 | 512 | 1 | +415 | +4 | 400.0% |
-| 98 | LOOP | Loop Industries | 5 | 25 | 582 | 1 | +484 | +4 | 400.0% |
-| 99 | CAN | Canaan | 5 | 6 | 596 | 1 | +497 | +4 | 400.0% |
-| 40 | BB | BlackBerry | 12 | 19 | 153 | 3 | +113 | +9 | 300.0% |
+| 39 | MCD | McDonald | 12 | 87 | 197 | 1 | +158 | +11 | 1100.0% |
+| 52 | UPRO | ProShares Trust - ProShares UltraPro S&P 500 ETF | 10 | 9 | 544 | 1 | +492 | +9 | 900.0% |
+| 67 | LOT | Lotus Technology | 8 | 22 | 700 | 1 | +633 | +7 | 700.0% |
+| 75 | VGAS | Verde Clean Fuels | 7 | 17 | 696 | 1 | +621 | +6 | 600.0% |
+| 76 | UMAC | Unusual Machines | 7 | 8 | 699 | 1 | +623 | +6 | 600.0% |
+| 9 | SNOW | Snowflake | 56 | 124 | 88 | 9 | +79 | +47 | 522.2% |
+| 80 | ADP | Automatic Data Processing | 6 | 23 | 216 | 1 | +136 | +5 | 500.0% |
+| 84 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 6 | 10 | 466 | 1 | +382 | +5 | 500.0% |
+| 87 | BIS | ProShares Trust - ProShares UltraShort Nasdaq Biotechnology | 6 | 14 | 524 | 1 | +437 | +5 | 500.0% |
+| 88 | MC | Moelis & Company | 6 | 18 | 572 | 1 | +484 | +5 | 500.0% |
+| 47 | ALAB | Astera Labs | 11 | 12 | 716 | 2 | +669 | +9 | 450.0% |
+| 94 | DB | Deutsche Bank | 5 | 7 | 287 | 1 | +193 | +4 | 400.0% |
+| 99 | RSP | Invesco Capital Management LLC - Invesco S&P 500 Equal Weight ETF | 5 | 14 | 515 | 1 | +416 | +4 | 400.0% |
+| 100 | LOOP | Loop Industries | 5 | 24 | 586 | 1 | +486 | +4 | 400.0% |
+| 38 | BB | BlackBerry | 13 | 20 | 437 | 3 | +399 | +10 | 333.3% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 41 | ALAB | Astera Labs | 12 | 13 | 716 | 1 | +675 | +11 | 1100.0% |
-| 68 | LOT | Lotus Technology | 8 | 23 | 693 | 1 | +625 | +7 | 700.0% |
-| 74 | VGAS | Verde Clean Fuels | 7 | 16 | 696 | 1 | +622 | +6 | 600.0% |
-| 12 | OG | Onion Global | 47 | 1419 | 629 | 1 | +617 | +46 | 4600.0% |
-| 75 | UMAC | Unusual Machines | 7 | 8 | 692 | 1 | +617 | +6 | 600.0% |
-| 87 | DQ | DAQO New Energy | 6 | 89 | 676 | - | +589 | - | - |
-| 99 | CAN | Canaan | 5 | 6 | 596 | 1 | +497 | +4 | 400.0% |
-| 52 | UPRO | ProShares Trust - ProShares UltraPro S&P 500 ETF | 10 | 9 | 539 | 1 | +487 | +9 | 900.0% |
-| 98 | LOOP | Loop Industries | 5 | 25 | 582 | 1 | +484 | +4 | 400.0% |
-| 84 | BIS | ProShares Trust - ProShares UltraShort Nasdaq Biotechnology | 6 | 16 | 524 | 1 | +440 | +5 | 500.0% |
-| 97 | RSP | Invesco Capital Management LLC - Invesco S&P 500 Equal Weight ETF | 5 | 14 | 512 | 1 | +415 | +4 | 400.0% |
-| 83 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 6 | 10 | 464 | 1 | +381 | +5 | 500.0% |
+| 47 | ALAB | Astera Labs | 11 | 12 | 716 | 2 | +669 | +9 | 450.0% |
+| 67 | LOT | Lotus Technology | 8 | 22 | 700 | 1 | +633 | +7 | 700.0% |
+| 76 | UMAC | Unusual Machines | 7 | 8 | 699 | 1 | +623 | +6 | 600.0% |
+| 75 | VGAS | Verde Clean Fuels | 7 | 17 | 696 | 1 | +621 | +6 | 600.0% |
+| 15 | OG | Onion Global | 37 | 213 | 634 | 2 | +619 | +35 | 1750.0% |
+| 52 | UPRO | ProShares Trust - ProShares UltraPro S&P 500 ETF | 10 | 9 | 544 | 1 | +492 | +9 | 900.0% |
+| 100 | LOOP | Loop Industries | 5 | 24 | 586 | 1 | +486 | +4 | 400.0% |
+| 88 | MC | Moelis & Company | 6 | 18 | 572 | 1 | +484 | +5 | 500.0% |
+| 87 | BIS | ProShares Trust - ProShares UltraShort Nasdaq Biotechnology | 6 | 14 | 524 | 1 | +437 | +5 | 500.0% |
+| 99 | RSP | Invesco Capital Management LLC - Invesco S&P 500 Equal Weight ETF | 5 | 14 | 515 | 1 | +416 | +4 | 400.0% |
+| 38 | BB | BlackBerry | 13 | 20 | 437 | 3 | +399 | +10 | 333.3% |
+| 84 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 6 | 10 | 466 | 1 | +382 | +5 | 500.0% |
 | 37 | BYND | Beyond Meat | 13 | 21 | 366 | 1 | +329 | +12 | 1200.0% |
-| 9 | WB | Weibo | 62 | 245 | 291 | 1 | +282 | +61 | 6100.0% |
-| 7 | CRM | Salesforce | 70 | 189 | 269 | 1 | +262 | +69 | 6900.0% |
-| 50 | MDB | MongoDB | 10 | 18 | 310 | 3 | +260 | +7 | 233.3% |
-| 91 | DB | Deutsche Bank | 5 | 7 | 286 | 1 | +195 | +4 | 400.0% |
-| 36 | MCD | McDonald | 13 | 93 | 197 | 1 | +161 | +12 | 1200.0% |
-| 80 | ADP | Automatic Data Processing | 6 | 24 | 216 | 1 | +136 | +5 | 500.0% |
-| 3 | GOAT | VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat | 138 | 17629 | 125 | 4 | +122 | +134 | 3350.0% |
+| 11 | WB | Weibo | 53 | 208 | 292 | 1 | +281 | +52 | 5200.0% |
+| 7 | CRM | Salesforce | 73 | 198 | 269 | 1 | +262 | +72 | 7200.0% |
+| 50 | MDB | MongoDB | 10 | 19 | 311 | 4 | +261 | +6 | 150.0% |
+| 94 | DB | Deutsche Bank | 5 | 7 | 287 | 1 | +193 | +4 | 400.0% |
+| 39 | MCD | McDonald | 12 | 87 | 197 | 1 | +158 | +11 | 1100.0% |
+| 80 | ADP | Automatic Data Processing | 6 | 23 | 216 | 1 | +136 | +5 | 500.0% |
+| 79 | TP | Ticketplus | 7 | 18 | 185 | 3 | +106 | +4 | 133.3% |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,40 +87,42 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 7 | CRM | Salesforce | 70 | 189 | 269 | 1 | +262 | +69 | 6900.0% |
-| 9 | WB | Weibo | 62 | 245 | 291 | 1 | +282 | +61 | 6100.0% |
-| 12 | OG | Onion Global | 47 | 1419 | 629 | 1 | +617 | +46 | 4600.0% |
-| 3 | GOAT | VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat | 138 | 17629 | 125 | 4 | +122 | +134 | 3350.0% |
-| 36 | MCD | McDonald | 13 | 93 | 197 | 1 | +161 | +12 | 1200.0% |
+| 7 | CRM | Salesforce | 73 | 198 | 269 | 1 | +262 | +72 | 7200.0% |
+| 11 | WB | Weibo | 53 | 208 | 292 | 1 | +281 | +52 | 5200.0% |
+| 5 | GOAT | VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global Wide Moat | 109 | 15678 | 108 | 4 | +103 | +105 | 2625.0% |
+| 15 | OG | Onion Global | 37 | 213 | 634 | 2 | +619 | +35 | 1750.0% |
 | 37 | BYND | Beyond Meat | 13 | 21 | 366 | 1 | +329 | +12 | 1200.0% |
-| 41 | ALAB | Astera Labs | 12 | 13 | 716 | 1 | +675 | +11 | 1100.0% |
-| 52 | UPRO | ProShares Trust - ProShares UltraPro S&P 500 ETF | 10 | 9 | 539 | 1 | +487 | +9 | 900.0% |
-| 68 | LOT | Lotus Technology | 8 | 23 | 693 | 1 | +625 | +7 | 700.0% |
-| 74 | VGAS | Verde Clean Fuels | 7 | 16 | 696 | 1 | +622 | +6 | 600.0% |
-| 75 | UMAC | Unusual Machines | 7 | 8 | 692 | 1 | +617 | +6 | 600.0% |
-| 11 | SNOW | Snowflake | 54 | 114 | 85 | 8 | +74 | +46 | 575.0% |
-| 80 | ADP | Automatic Data Processing | 6 | 24 | 216 | 1 | +136 | +5 | 500.0% |
-| 83 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 6 | 10 | 464 | 1 | +381 | +5 | 500.0% |
-| 84 | BIS | ProShares Trust - ProShares UltraShort Nasdaq Biotechnology | 6 | 16 | 524 | 1 | +440 | +5 | 500.0% |
-| 91 | DB | Deutsche Bank | 5 | 7 | 286 | 1 | +195 | +4 | 400.0% |
-| 97 | RSP | Invesco Capital Management LLC - Invesco S&P 500 Equal Weight ETF | 5 | 14 | 512 | 1 | +415 | +4 | 400.0% |
-| 98 | LOOP | Loop Industries | 5 | 25 | 582 | 1 | +484 | +4 | 400.0% |
-| 99 | CAN | Canaan | 5 | 6 | 596 | 1 | +497 | +4 | 400.0% |
-| 40 | BB | BlackBerry | 12 | 19 | 153 | 3 | +113 | +9 | 300.0% |
-| 64 | PUMP | ProPetro | 8 | 25 | 130 | 2 | +66 | +6 | 300.0% |
-| 65 | RKT | Rocket Companies | 8 | 9 | 167 | 2 | +102 | +6 | 300.0% |
-| 70 | WEN | Wendy’s Company | 7 | 15 | 144 | 2 | +74 | +5 | 250.0% |
-| 18 | PR | Permian Resources | 34 | 1645 | 52 | 10 | +34 | +24 | 240.0% |
-| 22 | KO | Coca-Cola | 27 | 56 | 75 | 8 | +53 | +19 | 237.5% |
-| 50 | MDB | MongoDB | 10 | 18 | 310 | 3 | +260 | +7 | 233.3% |
-| 53 | GME | GameStop | 10 | 73 | 163 | 3 | +110 | +7 | 233.3% |
-| 29 | YOU | CLEAR Secure | 22 | 150 | 93 | 7 | +64 | +15 | 214.3% |
-| 79 | MA | Mastercard | 6 | 15 | 74 | 2 | -5 | +4 | 200.0% |
-| 38 | TQQQ | ProShares Trust - ProShares UltraPro QQQ | 13 | 23 | 91 | 5 | +53 | +8 | 160.0% |
-| 71 | JD | Jingdong Mall | 7 | 58 | 101 | 3 | +30 | +4 | 133.3% |
-| 78 | TP | Ticketplus | 7 | 17 | 185 | 3 | +107 | +4 | 133.3% |
-| 31 | IT | Gartner | 20 | 31 | 35 | 9 | +4 | +11 | 122.2% |
-| 35 | ASML | ASML | 14 | 86 | 78 | 7 | +43 | +7 | 100.0% |
-| 49 | NOW | ServiceNow | 10 | 22 | 115 | 5 | +66 | +5 | 100.0% |
-| 51 | MRNA | Moderna | 10 | 23 | 84 | 5 | +33 | +5 | 100.0% |
-| 66 | ANY | Sphere 3D | 8 | 16 | 133 | 4 | +67 | +4 | 100.0% |
+| 39 | MCD | McDonald | 12 | 87 | 197 | 1 | +158 | +11 | 1100.0% |
+| 52 | UPRO | ProShares Trust - ProShares UltraPro S&P 500 ETF | 10 | 9 | 544 | 1 | +492 | +9 | 900.0% |
+| 67 | LOT | Lotus Technology | 8 | 22 | 700 | 1 | +633 | +7 | 700.0% |
+| 75 | VGAS | Verde Clean Fuels | 7 | 17 | 696 | 1 | +621 | +6 | 600.0% |
+| 76 | UMAC | Unusual Machines | 7 | 8 | 699 | 1 | +623 | +6 | 600.0% |
+| 9 | SNOW | Snowflake | 56 | 124 | 88 | 9 | +79 | +47 | 522.2% |
+| 80 | ADP | Automatic Data Processing | 6 | 23 | 216 | 1 | +136 | +5 | 500.0% |
+| 84 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 6 | 10 | 466 | 1 | +382 | +5 | 500.0% |
+| 87 | BIS | ProShares Trust - ProShares UltraShort Nasdaq Biotechnology | 6 | 14 | 524 | 1 | +437 | +5 | 500.0% |
+| 88 | MC | Moelis & Company | 6 | 18 | 572 | 1 | +484 | +5 | 500.0% |
+| 47 | ALAB | Astera Labs | 11 | 12 | 716 | 2 | +669 | +9 | 450.0% |
+| 94 | DB | Deutsche Bank | 5 | 7 | 287 | 1 | +193 | +4 | 400.0% |
+| 99 | RSP | Invesco Capital Management LLC - Invesco S&P 500 Equal Weight ETF | 5 | 14 | 515 | 1 | +416 | +4 | 400.0% |
+| 100 | LOOP | Loop Industries | 5 | 24 | 586 | 1 | +486 | +4 | 400.0% |
+| 38 | BB | BlackBerry | 13 | 20 | 437 | 3 | +399 | +10 | 333.3% |
+| 62 | WEN | Wendy’s Company | 8 | 18 | 142 | 2 | +80 | +6 | 300.0% |
+| 65 | PUMP | ProPetro | 8 | 25 | 127 | 2 | +62 | +6 | 300.0% |
+| 30 | YOU | CLEAR Secure | 21 | 148 | 82 | 6 | +52 | +15 | 250.0% |
+| 68 | MA | Mastercard | 7 | 18 | 72 | 2 | +4 | +5 | 250.0% |
+| 17 | PR | Permian Resources | 34 | 1879 | 61 | 10 | +44 | +24 | 240.0% |
+| 24 | KO | Coca-Cola | 25 | 57 | 73 | 8 | +49 | +17 | 212.5% |
+| 36 | TQQQ | ProShares Trust - ProShares UltraPro QQQ | 14 | 29 | 107 | 5 | +71 | +9 | 180.0% |
+| 50 | MDB | MongoDB | 10 | 19 | 311 | 4 | +261 | +6 | 150.0% |
+| 95 | SMCI | Supermicro | 5 | 22 | 144 | 2 | +49 | +3 | 150.0% |
+| 70 | JD | Jingdong Mall | 7 | 64 | 102 | 3 | +32 | +4 | 133.3% |
+| 73 | RKT | Rocket Companies | 7 | 8 | 168 | 3 | +95 | +4 | 133.3% |
+| 79 | TP | Ticketplus | 7 | 18 | 185 | 3 | +106 | +4 | 133.3% |
+| 58 | GME | GameStop | 9 | 74 | 125 | 4 | +67 | +5 | 125.0% |
+| 43 | SO | Southern Company | 11 | 15 | 66 | 5 | +23 | +6 | 120.0% |
+| 28 | IT | Gartner | 21 | 37 | 36 | 10 | +8 | +11 | 110.0% |
+| 49 | NOW | ServiceNow | 10 | 22 | 97 | 5 | +48 | +5 | 100.0% |
+| 51 | MRNA | Moderna | 10 | 23 | 78 | 5 | +27 | +5 | 100.0% |
+| 66 | ANY | Sphere 3D | 8 | 15 | 131 | 4 | +65 | +4 | 100.0% |
+| 82 | JUST | Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF | 6 | 14 | 120 | 3 | +38 | +3 | 100.0% |
