@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-10T15:25:44+00:00`
+- 抓取时间：`2026-12-10T16:55:19+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 1105 | 6777 | 1 | 1091 | 0 | +14 | 1.3% |
-| 2 | SPY | SPDR S&P 500 ETF Trust | 313 | 607 | 2 | 222 | 0 | +91 | 41.0% |
-| 3 | AVGO | Broadcom | 239 | 516 | 13 | 49 | +10 | +190 | 387.8% |
-| 4 | MU | Micron Technology | 177 | 344 | 5 | 119 | +1 | +58 | 48.7% |
-| 5 | QQQ | Invesco QQQ ETF | 130 | 486 | 3 | 142 | -2 | -12 | -8.5% |
-| 6 | DTE | DTE Energy | 90 | 285 | 18 | 39 | +12 | +51 | 130.8% |
-| 7 | ET | Energy Transfer Partners | 69 | 193 | 11 | 61 | +4 | +8 | 13.1% |
-| 8 | ADBE | Adobe | 65 | 96 | 199 | 1 | +191 | +64 | 6400.0% |
-| 9 | GME | GameStop | 54 | 1995 | 29 | 20 | +20 | +34 | 170.0% |
-| 10 | GOOG | Alphabet (Google) | 53 | 109 | 10 | 59 | 0 | -6 | -10.2% |
-| 11 | GOOGL | Alphabet (Google) | 53 | 129 | 9 | 61 | -2 | -8 | -13.1% |
-| 12 | MSFT | Microsoft | 52 | 104 | 7 | 72 | -5 | -20 | -27.8% |
-| 13 | AMD | AMD | 47 | 47 | 6 | 75 | -7 | -28 | -37.3% |
-| 14 | TSLA | Tesla | 46 | 69 | 12 | 47 | -2 | -1 | -2.1% |
-| 15 | IT | Gartner | 41 | 143 | 25 | 20 | +10 | +21 | 105.0% |
-| 16 | AM | Antero Midstream | 37 | 73 | 27 | 29 | +11 | +8 | 27.6% |
-| 17 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 37 | 495 | 16 | 42 | -1 | -5 | -11.9% |
-| 18 | VOO | Vanguard S&P 500 ETF | 36 | 75 | 15 | 48 | -3 | -12 | -25.0% |
-| 19 | YOU | CLEAR Secure | 33 | 107 | 24 | 27 | +5 | +6 | 22.2% |
-| 20 | SNDK | Sandisk | 28 | 54 | 21 | 40 | +1 | -12 | -30.0% |
+| 1 | NVDA | NVIDIA | 1152 | 7007 | 1 | 1075 | 0 | +77 | 7.2% |
+| 2 | SPY | SPDR S&P 500 ETF Trust | 380 | 732 | 2 | 204 | 0 | +176 | 86.3% |
+| 3 | AVGO | Broadcom | 238 | 518 | 13 | 55 | +10 | +183 | 332.7% |
+| 4 | QQQ | Invesco QQQ ETF | 165 | 602 | 3 | 128 | -1 | +37 | 28.9% |
+| 5 | MU | Micron Technology | 139 | 254 | 5 | 182 | 0 | -43 | -23.6% |
+| 6 | DTE | DTE Energy | 90 | 311 | 18 | 38 | +12 | +52 | 136.8% |
+| 7 | ADBE | Adobe | 65 | 96 | 198 | 3 | +191 | +62 | 2066.7% |
+| 8 | ET | Energy Transfer Partners | 60 | 173 | 11 | 67 | +3 | -7 | -10.4% |
+| 9 | GME | GameStop | 59 | 2036 | 29 | 17 | +20 | +42 | 247.1% |
+| 10 | GOOG | Alphabet (Google) | 55 | 116 | 10 | 57 | 0 | -2 | -3.5% |
+| 11 | TSLA | Tesla | 52 | 81 | 12 | 47 | +1 | +5 | 10.6% |
+| 12 | GOOGL | Alphabet (Google) | 48 | 112 | 9 | 67 | -3 | -19 | -28.4% |
+| 13 | AMD | AMD | 46 | 42 | 6 | 69 | -7 | -23 | -33.3% |
+| 14 | VOO | Vanguard S&P 500 ETF | 45 | 98 | 15 | 46 | +1 | -1 | -2.2% |
+| 15 | MSFT | Microsoft | 45 | 97 | 7 | 76 | -8 | -31 | -40.8% |
+| 16 | IT | Gartner | 43 | 144 | 25 | 17 | +9 | +26 | 152.9% |
+| 17 | BYND | Beyond Meat | 36 | 36 | 105 | 1 | +88 | +35 | 3500.0% |
+| 18 | AM | Antero Midstream | 31 | 61 | 28 | 34 | +10 | -3 | -8.8% |
+| 19 | YOU | CLEAR Secure | 30 | 95 | 24 | 24 | +5 | +6 | 25.0% |
+| 20 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 30 | 527 | 16 | 43 | -4 | -13 | -30.2% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 8 | ADBE | Adobe | 65 | 96 | 199 | 1 | +191 | +64 | 6400.0% |
-| 23 | BYND | Beyond Meat | 26 | 24 | 106 | 2 | +83 | +24 | 1200.0% |
-| 39 | UI | Ubiquiti | 13 | 143 | 362 | 1 | +323 | +12 | 1200.0% |
-| 43 | CHWY | Chewy | 12 | 70 | 333 | 1 | +290 | +11 | 1100.0% |
-| 49 | AMC | AMC Entertainment | 11 | 75 | 561 | 1 | +512 | +10 | 1000.0% |
-| 57 | ARM | Arm Holdings | 10 | 17 | 689 | 1 | +632 | +9 | 900.0% |
-| 22 | IBKR | Interactive Brokers | 26 | 128 | 134 | 3 | +112 | +23 | 766.7% |
-| 64 | OR | Osisko Gold Royalties | 8 | 23 | 159 | 1 | +95 | +7 | 700.0% |
-| 69 | MOBX | Mobix Labs | 8 | 18 | 706 | 1 | +637 | +7 | 700.0% |
-| 75 | OUT | Outfront Media | 7 | 38 | 589 | 1 | +514 | +6 | 600.0% |
-| 77 | MA | Mastercard | 6 | 12 | 192 | 1 | +115 | +5 | 500.0% |
-| 79 | HD | Home Depot | 6 | 13 | 194 | 1 | +115 | +5 | 500.0% |
-| 81 | MS | Morgan Stanley | 6 | 10 | 275 | 1 | +194 | +5 | 500.0% |
-| 85 | RTH | VanEck Vectors ETF Trust - VanEck Vectors Retail ETF | 6 | 25 | 445 | 1 | +360 | +5 | 500.0% |
-| 88 | RIVN | Rivian | 6 | 7 | 616 | 1 | +528 | +5 | 500.0% |
-| 89 | API | Agora.io | 6 | 3 | 182 | 1 | +93 | +5 | 500.0% |
-| 97 | LOVE | LoveSac | 5 | 11 | 173 | 1 | +76 | +4 | 400.0% |
-| 98 | UEC | Uranium Energy | 5 | 5 | 596 | 1 | +498 | +4 | 400.0% |
-| 100 | GROW | U.S. Global Investors | 5 | 7 | 704 | 1 | +604 | +4 | 400.0% |
-| 3 | AVGO | Broadcom | 239 | 516 | 13 | 49 | +10 | +190 | 387.8% |
+| 17 | BYND | Beyond Meat | 36 | 36 | 105 | 1 | +88 | +35 | 3500.0% |
+| 7 | ADBE | Adobe | 65 | 96 | 198 | 3 | +191 | +62 | 2066.7% |
+| 21 | IBKR | Interactive Brokers | 30 | 168 | 132 | 2 | +111 | +28 | 1400.0% |
+| 40 | UI | Ubiquiti | 14 | 153 | 361 | 1 | +321 | +13 | 1300.0% |
+| 54 | ARM | Arm Holdings | 10 | 17 | 690 | 1 | +636 | +9 | 900.0% |
+| 55 | OUT | Outfront Media | 10 | 47 | 590 | 1 | +535 | +9 | 900.0% |
+| 59 | AMC | AMC Entertainment | 9 | 99 | 563 | 1 | +504 | +8 | 800.0% |
+| 63 | HD | Home Depot | 9 | 29 | 193 | 1 | +130 | +8 | 800.0% |
+| 64 | MOBX | Mobix Labs | 8 | 23 | 706 | 1 | +642 | +7 | 700.0% |
+| 66 | PL | Planet Labs | 8 | 19 | 639 | 1 | +573 | +7 | 700.0% |
+| 73 | MS | Morgan Stanley | 8 | 10 | 275 | 1 | +202 | +7 | 700.0% |
+| 75 | SMA | SmartStop Self Storage REIT | 7 | 19 | 97 | 1 | +22 | +6 | 600.0% |
+| 84 | MA | Mastercard | 7 | 17 | 191 | 1 | +107 | +6 | 600.0% |
+| 87 | LOVE | LoveSac | 6 | 13 | 169 | 1 | +82 | +5 | 500.0% |
+| 88 | RTH | VanEck Vectors ETF Trust - VanEck Vectors Retail ETF | 6 | 27 | 447 | 1 | +359 | +5 | 500.0% |
+| 91 | DOW | Dow | 6 | 20 | 82 | 1 | -9 | +5 | 500.0% |
+| 95 | GROW | U.S. Global Investors | 5 | 7 | 705 | 1 | +610 | +4 | 400.0% |
+| 99 | UEC | Uranium Energy | 5 | 5 | 597 | 1 | +498 | +4 | 400.0% |
+| 62 | ICE | Intercontinental Exchange | 9 | 376 | 242 | 2 | +180 | +7 | 350.0% |
+| 3 | AVGO | Broadcom | 238 | 518 | 13 | 55 | +10 | +183 | 332.7% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 69 | MOBX | Mobix Labs | 8 | 18 | 706 | 1 | +637 | +7 | 700.0% |
-| 57 | ARM | Arm Holdings | 10 | 17 | 689 | 1 | +632 | +9 | 900.0% |
-| 100 | GROW | U.S. Global Investors | 5 | 7 | 704 | 1 | +604 | +4 | 400.0% |
-| 88 | RIVN | Rivian | 6 | 7 | 616 | 1 | +528 | +5 | 500.0% |
-| 75 | OUT | Outfront Media | 7 | 38 | 589 | 1 | +514 | +6 | 600.0% |
-| 49 | AMC | AMC Entertainment | 11 | 75 | 561 | 1 | +512 | +10 | 1000.0% |
-| 98 | UEC | Uranium Energy | 5 | 5 | 596 | 1 | +498 | +4 | 400.0% |
-| 85 | RTH | VanEck Vectors ETF Trust - VanEck Vectors Retail ETF | 6 | 25 | 445 | 1 | +360 | +5 | 500.0% |
-| 39 | UI | Ubiquiti | 13 | 143 | 362 | 1 | +323 | +12 | 1200.0% |
-| 43 | CHWY | Chewy | 12 | 70 | 333 | 1 | +290 | +11 | 1100.0% |
-| 95 | HE | Hawaiian Electric Industries | 5 | 54 | 337 | 2 | +242 | +3 | 150.0% |
-| 81 | MS | Morgan Stanley | 6 | 10 | 275 | 1 | +194 | +5 | 500.0% |
-| 8 | ADBE | Adobe | 65 | 96 | 199 | 1 | +191 | +64 | 6400.0% |
-| 62 | ICE | Intercontinental Exchange | 8 | 364 | 243 | 2 | +181 | +6 | 300.0% |
-| 77 | MA | Mastercard | 6 | 12 | 192 | 1 | +115 | +5 | 500.0% |
-| 79 | HD | Home Depot | 6 | 13 | 194 | 1 | +115 | +5 | 500.0% |
-| 22 | IBKR | Interactive Brokers | 26 | 128 | 134 | 3 | +112 | +23 | 766.7% |
-| 59 | MAGA | ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF | 9 | 24 | 168 | 3 | +109 | +6 | 200.0% |
-| 64 | OR | Osisko Gold Royalties | 8 | 23 | 159 | 1 | +95 | +7 | 700.0% |
-| 89 | API | Agora.io | 6 | 3 | 182 | 1 | +93 | +5 | 500.0% |
+| 64 | MOBX | Mobix Labs | 8 | 23 | 706 | 1 | +642 | +7 | 700.0% |
+| 54 | ARM | Arm Holdings | 10 | 17 | 690 | 1 | +636 | +9 | 900.0% |
+| 95 | GROW | U.S. Global Investors | 5 | 7 | 705 | 1 | +610 | +4 | 400.0% |
+| 66 | PL | Planet Labs | 8 | 19 | 639 | 1 | +573 | +7 | 700.0% |
+| 55 | OUT | Outfront Media | 10 | 47 | 590 | 1 | +535 | +9 | 900.0% |
+| 98 | RIVN | Rivian | 5 | 7 | 617 | 4 | +519 | +1 | 25.0% |
+| 59 | AMC | AMC Entertainment | 9 | 99 | 563 | 1 | +504 | +8 | 800.0% |
+| 99 | UEC | Uranium Energy | 5 | 5 | 597 | 1 | +498 | +4 | 400.0% |
+| 88 | RTH | VanEck Vectors ETF Trust - VanEck Vectors Retail ETF | 6 | 27 | 447 | 1 | +359 | +5 | 500.0% |
+| 40 | UI | Ubiquiti | 14 | 153 | 361 | 1 | +321 | +13 | 1300.0% |
+| 89 | OR | Osisko Gold Royalties | 6 | 21 | 383 | 4 | +294 | +2 | 50.0% |
+| 52 | CHWY | Chewy | 11 | 70 | 333 | 3 | +281 | +8 | 266.7% |
+| 73 | MS | Morgan Stanley | 8 | 10 | 275 | 1 | +202 | +7 | 700.0% |
+| 7 | ADBE | Adobe | 65 | 96 | 198 | 3 | +191 | +62 | 2066.7% |
+| 62 | ICE | Intercontinental Exchange | 9 | 376 | 242 | 2 | +180 | +7 | 350.0% |
+| 63 | HD | Home Depot | 9 | 29 | 193 | 1 | +130 | +8 | 800.0% |
+| 21 | IBKR | Interactive Brokers | 30 | 168 | 132 | 2 | +111 | +28 | 1400.0% |
+| 84 | MA | Mastercard | 7 | 17 | 191 | 1 | +107 | +6 | 600.0% |
+| 61 | MAGA | ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF | 9 | 29 | 164 | 3 | +103 | +6 | 200.0% |
+| 85 | API | Agora.io | 6 | 4 | 179 | - | +94 | - | - |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,40 +87,39 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 8 | ADBE | Adobe | 65 | 96 | 199 | 1 | +191 | +64 | 6400.0% |
-| 23 | BYND | Beyond Meat | 26 | 24 | 106 | 2 | +83 | +24 | 1200.0% |
-| 39 | UI | Ubiquiti | 13 | 143 | 362 | 1 | +323 | +12 | 1200.0% |
-| 43 | CHWY | Chewy | 12 | 70 | 333 | 1 | +290 | +11 | 1100.0% |
-| 49 | AMC | AMC Entertainment | 11 | 75 | 561 | 1 | +512 | +10 | 1000.0% |
-| 57 | ARM | Arm Holdings | 10 | 17 | 689 | 1 | +632 | +9 | 900.0% |
-| 22 | IBKR | Interactive Brokers | 26 | 128 | 134 | 3 | +112 | +23 | 766.7% |
-| 64 | OR | Osisko Gold Royalties | 8 | 23 | 159 | 1 | +95 | +7 | 700.0% |
-| 69 | MOBX | Mobix Labs | 8 | 18 | 706 | 1 | +637 | +7 | 700.0% |
-| 75 | OUT | Outfront Media | 7 | 38 | 589 | 1 | +514 | +6 | 600.0% |
-| 77 | MA | Mastercard | 6 | 12 | 192 | 1 | +115 | +5 | 500.0% |
-| 79 | HD | Home Depot | 6 | 13 | 194 | 1 | +115 | +5 | 500.0% |
-| 81 | MS | Morgan Stanley | 6 | 10 | 275 | 1 | +194 | +5 | 500.0% |
-| 85 | RTH | VanEck Vectors ETF Trust - VanEck Vectors Retail ETF | 6 | 25 | 445 | 1 | +360 | +5 | 500.0% |
-| 88 | RIVN | Rivian | 6 | 7 | 616 | 1 | +528 | +5 | 500.0% |
-| 89 | API | Agora.io | 6 | 3 | 182 | 1 | +93 | +5 | 500.0% |
-| 97 | LOVE | LoveSac | 5 | 11 | 173 | 1 | +76 | +4 | 400.0% |
-| 98 | UEC | Uranium Energy | 5 | 5 | 596 | 1 | +498 | +4 | 400.0% |
-| 100 | GROW | U.S. Global Investors | 5 | 7 | 704 | 1 | +604 | +4 | 400.0% |
-| 3 | AVGO | Broadcom | 239 | 516 | 13 | 49 | +10 | +190 | 387.8% |
-| 46 | CD | Chindata | 12 | 27 | 114 | 3 | +68 | +9 | 300.0% |
-| 62 | ICE | Intercontinental Exchange | 8 | 364 | 243 | 2 | +181 | +6 | 300.0% |
-| 34 | SO | Southern Company | 15 | 57 | 103 | 5 | +69 | +10 | 200.0% |
-| 44 | FOR | Forestar Group | 12 | 34 | 111 | 4 | +67 | +8 | 200.0% |
-| 59 | MAGA | ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF | 9 | 24 | 168 | 3 | +109 | +6 | 200.0% |
-| 78 | TSM | TSMC | 6 | 12 | 144 | 2 | +66 | +4 | 200.0% |
-| 48 | TQQQ | ProShares Trust - ProShares UltraPro QQQ | 11 | 13 | 108 | 4 | +60 | +7 | 175.0% |
-| 9 | GME | GameStop | 54 | 1995 | 29 | 20 | +20 | +34 | 170.0% |
-| 21 | AMZN | Amazon | 27 | 40 | 35 | 10 | +14 | +17 | 170.0% |
-| 94 | REAL | The RealReal | 5 | 10 | 151 | 2 | +57 | +3 | 150.0% |
-| 95 | HE | Hawaiian Electric Industries | 5 | 54 | 337 | 2 | +242 | +3 | 150.0% |
-| 30 | TLT | BlackRock Institutional Trust Company N.A. - BTC iShares 20+ Year Trea | 17 | 25 | 75 | 7 | +45 | +10 | 142.9% |
-| 6 | DTE | DTE Energy | 90 | 285 | 18 | 39 | +12 | +51 | 130.8% |
-| 24 | ALL | Allstate | 23 | 65 | 37 | 11 | +13 | +12 | 109.1% |
-| 15 | IT | Gartner | 41 | 143 | 25 | 20 | +10 | +21 | 105.0% |
-| 37 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 14 | 81 | 53 | 7 | +16 | +7 | 100.0% |
-| 92 | WAY | Waystar | 6 | 20 | 121 | 3 | +29 | +3 | 100.0% |
+| 17 | BYND | Beyond Meat | 36 | 36 | 105 | 1 | +88 | +35 | 3500.0% |
+| 7 | ADBE | Adobe | 65 | 96 | 198 | 3 | +191 | +62 | 2066.7% |
+| 21 | IBKR | Interactive Brokers | 30 | 168 | 132 | 2 | +111 | +28 | 1400.0% |
+| 40 | UI | Ubiquiti | 14 | 153 | 361 | 1 | +321 | +13 | 1300.0% |
+| 54 | ARM | Arm Holdings | 10 | 17 | 690 | 1 | +636 | +9 | 900.0% |
+| 55 | OUT | Outfront Media | 10 | 47 | 590 | 1 | +535 | +9 | 900.0% |
+| 59 | AMC | AMC Entertainment | 9 | 99 | 563 | 1 | +504 | +8 | 800.0% |
+| 63 | HD | Home Depot | 9 | 29 | 193 | 1 | +130 | +8 | 800.0% |
+| 64 | MOBX | Mobix Labs | 8 | 23 | 706 | 1 | +642 | +7 | 700.0% |
+| 66 | PL | Planet Labs | 8 | 19 | 639 | 1 | +573 | +7 | 700.0% |
+| 73 | MS | Morgan Stanley | 8 | 10 | 275 | 1 | +202 | +7 | 700.0% |
+| 75 | SMA | SmartStop Self Storage REIT | 7 | 19 | 97 | 1 | +22 | +6 | 600.0% |
+| 84 | MA | Mastercard | 7 | 17 | 191 | 1 | +107 | +6 | 600.0% |
+| 87 | LOVE | LoveSac | 6 | 13 | 169 | 1 | +82 | +5 | 500.0% |
+| 88 | RTH | VanEck Vectors ETF Trust - VanEck Vectors Retail ETF | 6 | 27 | 447 | 1 | +359 | +5 | 500.0% |
+| 91 | DOW | Dow | 6 | 20 | 82 | 1 | -9 | +5 | 500.0% |
+| 95 | GROW | U.S. Global Investors | 5 | 7 | 705 | 1 | +610 | +4 | 400.0% |
+| 99 | UEC | Uranium Energy | 5 | 5 | 597 | 1 | +498 | +4 | 400.0% |
+| 62 | ICE | Intercontinental Exchange | 9 | 376 | 242 | 2 | +180 | +7 | 350.0% |
+| 3 | AVGO | Broadcom | 238 | 518 | 13 | 55 | +10 | +183 | 332.7% |
+| 45 | CD | Chindata | 12 | 26 | 137 | 3 | +92 | +9 | 300.0% |
+| 27 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 22 | 92 | 53 | 6 | +26 | +16 | 266.7% |
+| 52 | CHWY | Chewy | 11 | 70 | 333 | 3 | +281 | +8 | 266.7% |
+| 83 | TSM | TSMC | 7 | 13 | 143 | 2 | +60 | +5 | 250.0% |
+| 9 | GME | GameStop | 59 | 2036 | 29 | 17 | +20 | +42 | 247.1% |
+| 41 | TQQQ | ProShares Trust - ProShares UltraPro QQQ | 13 | 15 | 88 | 4 | +47 | +9 | 225.0% |
+| 29 | TLT | BlackRock Institutional Trust Company N.A. - BTC iShares 20+ Year Trea | 19 | 28 | 73 | 6 | +44 | +13 | 216.7% |
+| 61 | MAGA | ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF | 9 | 29 | 164 | 3 | +103 | +6 | 200.0% |
+| 43 | SO | Southern Company | 13 | 54 | 100 | 5 | +57 | +8 | 160.0% |
+| 16 | IT | Gartner | 43 | 144 | 25 | 17 | +9 | +26 | 152.9% |
+| 24 | AMZN | Amazon | 27 | 37 | 37 | 11 | +13 | +16 | 145.5% |
+| 46 | UP | Wheels Up | 12 | 37 | 63 | 5 | +17 | +7 | 140.0% |
+| 47 | FOR | Forestar Group | 12 | 34 | 109 | 5 | +62 | +7 | 140.0% |
+| 6 | DTE | DTE Energy | 90 | 311 | 18 | 38 | +12 | +52 | 136.8% |
+| 76 | WAY | Waystar | 7 | 23 | 120 | 3 | +44 | +4 | 133.3% |
+| 93 | COST | Costco | 6 | 9 | 98 | 3 | +5 | +3 | 100.0% |
