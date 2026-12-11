@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-11T18:42:27+00:00`
+- 抓取时间：`2026-12-11T19:45:19+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 929 | 5146 | 1 | 1204 | 0 | -275 | -22.8% |
-| 2 | SPY | SPDR S&P 500 ETF Trust | 446 | 1344 | 2 | 439 | 0 | +7 | 1.6% |
-| 3 | QQQ | Invesco QQQ ETF | 160 | 627 | 5 | 183 | +2 | -23 | -12.6% |
-| 4 | GOOG | Alphabet (Google) | 134 | 824 | 12 | 55 | +8 | +79 | 143.6% |
-| 5 | MU | Micron Technology | 132 | 244 | 4 | 144 | -1 | -12 | -8.3% |
-| 6 | GME | GameStop | 102 | 2905 | 10 | 62 | +4 | +40 | 64.5% |
-| 7 | AMD | AMD | 93 | 542 | 14 | 49 | +7 | +44 | 89.8% |
-| 8 | GOOGL | Alphabet (Google) | 83 | 239 | 9 | 44 | +1 | +39 | 88.6% |
-| 9 | DTE | DTE Energy | 67 | 324 | 6 | 89 | -3 | -22 | -24.7% |
-| 10 | AVGO | Broadcom | 54 | 245 | 3 | 237 | -7 | -183 | -77.2% |
-| 11 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 53 | 134 | 17 | 30 | +6 | +23 | 76.7% |
-| 12 | MSFT | Microsoft | 53 | 114 | 11 | 45 | -1 | +8 | 17.8% |
-| 13 | VOO | Vanguard S&P 500 ETF | 48 | 122 | 18 | 53 | +5 | -5 | -9.4% |
-| 14 | TSLA | Tesla | 44 | 88 | 13 | 57 | -1 | -13 | -22.8% |
-| 15 | SPCX | SpaceX | 42 | 64 | 28 | 33 | +13 | +9 | 27.3% |
-| 16 | IT | Gartner | 42 | 315 | 15 | 44 | -1 | -2 | -4.5% |
-| 17 | NBIS | Nebius Group | 35 | 60 | 51 | 15 | +34 | +20 | 133.3% |
-| 18 | ET | Energy Transfer Partners | 32 | 86 | 7 | 60 | -11 | -28 | -46.7% |
-| 19 | META | Meta Platforms (Facebook) | 29 | 51 | 23 | 21 | +4 | +8 | 38.1% |
-| 20 | AM | Antero Midstream | 29 | 50 | 16 | 31 | -4 | -2 | -6.5% |
+| 1 | NVDA | NVIDIA | 896 | 5136 | 1 | 1233 | 0 | -337 | -27.3% |
+| 2 | SPY | SPDR S&P 500 ETF Trust | 422 | 1250 | 2 | 483 | 0 | -61 | -12.6% |
+| 3 | QQQ | Invesco QQQ ETF | 148 | 611 | 5 | 193 | +2 | -45 | -23.3% |
+| 4 | GOOG | Alphabet (Google) | 133 | 898 | 10 | 60 | +6 | +73 | 121.7% |
+| 5 | MU | Micron Technology | 126 | 234 | 4 | 149 | -1 | -23 | -15.4% |
+| 6 | GME | GameStop | 103 | 2952 | 9 | 56 | +3 | +47 | 83.9% |
+| 7 | GOOGL | Alphabet (Google) | 83 | 232 | 11 | 46 | +4 | +37 | 80.4% |
+| 8 | AMD | AMD | 82 | 506 | 14 | 57 | +6 | +25 | 43.9% |
+| 9 | DTE | DTE Energy | 69 | 342 | 6 | 87 | -3 | -18 | -20.7% |
+| 10 | AVGO | Broadcom | 55 | 247 | 3 | 235 | -7 | -180 | -76.6% |
+| 11 | MSFT | Microsoft | 52 | 107 | 13 | 43 | +2 | +9 | 20.9% |
+| 12 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 50 | 132 | 18 | 30 | +6 | +20 | 66.7% |
+| 13 | TSLA | Tesla | 44 | 102 | 12 | 62 | -1 | -18 | -29.0% |
+| 14 | VOO | Vanguard S&P 500 ETF | 42 | 119 | 16 | 58 | +2 | -16 | -27.6% |
+| 15 | IT | Gartner | 38 | 324 | 15 | 47 | 0 | -9 | -19.1% |
+| 16 | SPCX | SpaceX | 36 | 88 | 25 | 36 | +9 | 0 | 0.0% |
+| 17 | NBIS | Nebius Group | 34 | 56 | 34 | 17 | +17 | +17 | 100.0% |
+| 18 | ET | Energy Transfer Partners | 29 | 84 | 8 | 59 | -10 | -30 | -50.8% |
+| 19 | META | Meta Platforms (Facebook) | 28 | 50 | 26 | 21 | +7 | +7 | 33.3% |
+| 20 | NOW | ServiceNow | 27 | 51 | 40 | 21 | +20 | +6 | 28.6% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 30 | NFLX | Netflix | 22 | 32 | 183 | 1 | +153 | +21 | 2100.0% |
-| 46 | OI | O-I Glass | 15 | 15 | 386 | 1 | +340 | +14 | 1400.0% |
-| 49 | RC | Ready Capital | 14 | 660 | 583 | 1 | +534 | +13 | 1300.0% |
-| 50 | WHR | Whirlpool | 14 | 1808 | 251 | 1 | +201 | +13 | 1300.0% |
-| 56 | CAT | Caterpillar | 12 | 1856 | 206 | 1 | +150 | +11 | 1100.0% |
-| 62 | VNDA | Vanda Pharmaceuticals | 10 | 22 | 577 | 1 | +515 | +9 | 900.0% |
-| 69 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 9 | 13 | 511 | 1 | +442 | +8 | 800.0% |
-| 47 | GE | General Electric | 15 | 1782 | 223 | 2 | +176 | +13 | 650.0% |
-| 81 | TP | Ticketplus | 7 | 13 | 791 | 1 | +710 | +6 | 600.0% |
-| 82 | OG | Onion Global | 7 | 16 | 163 | 1 | +81 | +6 | 600.0% |
-| 33 | DELL | Dell | 18 | 29 | 120 | 3 | +87 | +15 | 500.0% |
-| 54 | CAN | Canaan | 12 | 29 | 160 | 2 | +106 | +10 | 500.0% |
-| 91 | DRS | Leonardo DRS | 6 | 46 | 708 | 1 | +617 | +5 | 500.0% |
-| 98 | USO | United States Commodity Funds LLC - United States Oil Fund | 6 | 11 | 446 | 1 | +348 | +5 | 500.0% |
-| 59 | IREN | Iris Energy | 11 | 15 | 632 | 2 | +573 | +9 | 450.0% |
-| 71 | HR | Healthcare Realty | 9 | 277 | 334 | 2 | +263 | +7 | 350.0% |
-| 52 | LINK | Interlink Electronics | 12 | 13 | 169 | 3 | +117 | +9 | 300.0% |
-| 45 | VT | Vanguard Group, Inc. - Vanguard Total World Stock ETF | 15 | 40 | 127 | 4 | +82 | +11 | 275.0% |
-| 87 | CMG | Chipotle Mexican Grill | 7 | 23 | 207 | 2 | +120 | +5 | 250.0% |
-| 26 | PL | Planet Labs | 26 | 50 | 165 | 8 | +139 | +18 | 225.0% |
+| 29 | NFLX | Netflix | 23 | 33 | 188 | 1 | +159 | +22 | 2200.0% |
+| 38 | OI | O-I Glass | 15 | 15 | 391 | 1 | +353 | +14 | 1400.0% |
+| 48 | WHR | Whirlpool | 13 | 15 | 253 | 1 | +205 | +12 | 1200.0% |
+| 75 | OG | Onion Global | 8 | 17 | 165 | 1 | +90 | +7 | 700.0% |
+| 37 | GE | General Electric | 15 | 1839 | 225 | 2 | +188 | +13 | 650.0% |
+| 85 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 7 | 8 | 514 | 1 | +429 | +6 | 600.0% |
+| 88 | TP | Ticketplus | 7 | 12 | 797 | 1 | +709 | +6 | 600.0% |
+| 32 | DELL | Dell | 18 | 28 | 125 | 3 | +93 | +15 | 500.0% |
+| 89 | AMAT | Applied Materials | 6 | 5 | 204 | 1 | +115 | +5 | 500.0% |
+| 91 | UNH | UnitedHealth | 6 | 11 | 254 | 1 | +163 | +5 | 500.0% |
+| 99 | DRS | Leonardo DRS | 6 | 44 | 713 | 1 | +614 | +5 | 500.0% |
+| 60 | CAN | Canaan | 10 | 21 | 162 | 2 | +102 | +8 | 400.0% |
+| 61 | IREN | Iris Energy | 10 | 12 | 637 | 2 | +576 | +8 | 400.0% |
+| 66 | HR | Healthcare Realty | 9 | 278 | 339 | 2 | +273 | +7 | 350.0% |
+| 51 | CAT | Caterpillar | 12 | 1909 | 211 | 3 | +160 | +9 | 300.0% |
+| 74 | VNDA | Vanda Pharmaceuticals | 8 | 16 | 582 | 2 | +508 | +6 | 300.0% |
+| 46 | RDDT | Reddit | 14 | 9 | 68 | 4 | +22 | +10 | 250.0% |
+| 78 | CMG | Chipotle Mexican Grill | 7 | 26 | 142 | 2 | +64 | +5 | 250.0% |
+| 96 | TIL | Instil Bio | 6 | 9 | 166 | 2 | +70 | +4 | 200.0% |
+| 34 | SOXS | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share | 17 | 24 | 87 | 6 | +53 | +11 | 183.3% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 81 | TP | Ticketplus | 7 | 13 | 791 | 1 | +710 | +6 | 600.0% |
-| 91 | DRS | Leonardo DRS | 6 | 46 | 708 | 1 | +617 | +5 | 500.0% |
-| 59 | IREN | Iris Energy | 11 | 15 | 632 | 2 | +573 | +9 | 450.0% |
-| 49 | RC | Ready Capital | 14 | 660 | 583 | 1 | +534 | +13 | 1300.0% |
-| 62 | VNDA | Vanda Pharmaceuticals | 10 | 22 | 577 | 1 | +515 | +9 | 900.0% |
-| 69 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 9 | 13 | 511 | 1 | +442 | +8 | 800.0% |
-| 98 | USO | United States Commodity Funds LLC - United States Oil Fund | 6 | 11 | 446 | 1 | +348 | +5 | 500.0% |
-| 46 | OI | O-I Glass | 15 | 15 | 386 | 1 | +340 | +14 | 1400.0% |
-| 71 | HR | Healthcare Realty | 9 | 277 | 334 | 2 | +263 | +7 | 350.0% |
-| 50 | WHR | Whirlpool | 14 | 1808 | 251 | 1 | +201 | +13 | 1300.0% |
-| 47 | GE | General Electric | 15 | 1782 | 223 | 2 | +176 | +13 | 650.0% |
-| 55 | DOW | Dow | 12 | 25 | 214 | 6 | +159 | +6 | 100.0% |
-| 30 | NFLX | Netflix | 22 | 32 | 183 | 1 | +153 | +21 | 2100.0% |
-| 56 | CAT | Caterpillar | 12 | 1856 | 206 | 1 | +150 | +11 | 1100.0% |
-| 26 | PL | Planet Labs | 26 | 50 | 165 | 8 | +139 | +18 | 225.0% |
-| 87 | CMG | Chipotle Mexican Grill | 7 | 23 | 207 | 2 | +120 | +5 | 250.0% |
-| 52 | LINK | Interlink Electronics | 12 | 13 | 169 | 3 | +117 | +9 | 300.0% |
-| 65 | KO | Coca-Cola | 10 | 21 | 177 | 4 | +112 | +6 | 150.0% |
-| 54 | CAN | Canaan | 12 | 29 | 160 | 2 | +106 | +10 | 500.0% |
-| 33 | DELL | Dell | 18 | 29 | 120 | 3 | +87 | +15 | 500.0% |
+| 88 | TP | Ticketplus | 7 | 12 | 797 | 1 | +709 | +6 | 600.0% |
+| 99 | DRS | Leonardo DRS | 6 | 44 | 713 | 1 | +614 | +5 | 500.0% |
+| 61 | IREN | Iris Energy | 10 | 12 | 637 | 2 | +576 | +8 | 400.0% |
+| 45 | RC | Ready Capital | 14 | 663 | 588 | - | +543 | - | - |
+| 74 | VNDA | Vanda Pharmaceuticals | 8 | 16 | 582 | 2 | +508 | +6 | 300.0% |
+| 85 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 7 | 8 | 514 | 1 | +429 | +6 | 600.0% |
+| 38 | OI | O-I Glass | 15 | 15 | 391 | 1 | +353 | +14 | 1400.0% |
+| 66 | HR | Healthcare Realty | 9 | 278 | 339 | 2 | +273 | +7 | 350.0% |
+| 48 | WHR | Whirlpool | 13 | 15 | 253 | 1 | +205 | +12 | 1200.0% |
+| 37 | GE | General Electric | 15 | 1839 | 225 | 2 | +188 | +13 | 650.0% |
+| 91 | UNH | UnitedHealth | 6 | 11 | 254 | 1 | +163 | +5 | 500.0% |
+| 51 | CAT | Caterpillar | 12 | 1909 | 211 | 3 | +160 | +9 | 300.0% |
+| 29 | NFLX | Netflix | 23 | 33 | 188 | 1 | +159 | +22 | 2200.0% |
+| 56 | KO | Coca-Cola | 10 | 24 | 182 | 4 | +126 | +6 | 150.0% |
+| 55 | LINK | Interlink Electronics | 11 | 12 | 171 | 4 | +116 | +7 | 175.0% |
+| 89 | AMAT | Applied Materials | 6 | 5 | 204 | 1 | +115 | +5 | 500.0% |
+| 76 | WMT | Walmart | 7 | 15 | 180 | 3 | +104 | +4 | 133.3% |
+| 60 | CAN | Canaan | 10 | 21 | 162 | 2 | +102 | +8 | 400.0% |
+| 32 | DELL | Dell | 18 | 28 | 125 | 3 | +93 | +15 | 500.0% |
+| 42 | VT | Vanguard Group, Inc. - Vanguard Total World Stock ETF | 14 | 28 | 132 | 5 | +90 | +9 | 180.0% |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,39 +87,33 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 30 | NFLX | Netflix | 22 | 32 | 183 | 1 | +153 | +21 | 2100.0% |
-| 46 | OI | O-I Glass | 15 | 15 | 386 | 1 | +340 | +14 | 1400.0% |
-| 49 | RC | Ready Capital | 14 | 660 | 583 | 1 | +534 | +13 | 1300.0% |
-| 50 | WHR | Whirlpool | 14 | 1808 | 251 | 1 | +201 | +13 | 1300.0% |
-| 56 | CAT | Caterpillar | 12 | 1856 | 206 | 1 | +150 | +11 | 1100.0% |
-| 62 | VNDA | Vanda Pharmaceuticals | 10 | 22 | 577 | 1 | +515 | +9 | 900.0% |
-| 69 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 9 | 13 | 511 | 1 | +442 | +8 | 800.0% |
-| 47 | GE | General Electric | 15 | 1782 | 223 | 2 | +176 | +13 | 650.0% |
-| 81 | TP | Ticketplus | 7 | 13 | 791 | 1 | +710 | +6 | 600.0% |
-| 82 | OG | Onion Global | 7 | 16 | 163 | 1 | +81 | +6 | 600.0% |
-| 33 | DELL | Dell | 18 | 29 | 120 | 3 | +87 | +15 | 500.0% |
-| 54 | CAN | Canaan | 12 | 29 | 160 | 2 | +106 | +10 | 500.0% |
-| 91 | DRS | Leonardo DRS | 6 | 46 | 708 | 1 | +617 | +5 | 500.0% |
-| 98 | USO | United States Commodity Funds LLC - United States Oil Fund | 6 | 11 | 446 | 1 | +348 | +5 | 500.0% |
-| 59 | IREN | Iris Energy | 11 | 15 | 632 | 2 | +573 | +9 | 450.0% |
-| 71 | HR | Healthcare Realty | 9 | 277 | 334 | 2 | +263 | +7 | 350.0% |
-| 52 | LINK | Interlink Electronics | 12 | 13 | 169 | 3 | +117 | +9 | 300.0% |
-| 45 | VT | Vanguard Group, Inc. - Vanguard Total World Stock ETF | 15 | 40 | 127 | 4 | +82 | +11 | 275.0% |
-| 87 | CMG | Chipotle Mexican Grill | 7 | 23 | 207 | 2 | +120 | +5 | 250.0% |
-| 26 | PL | Planet Labs | 26 | 50 | 165 | 8 | +139 | +18 | 225.0% |
-| 68 | FCF | First Commonwealth Financial Corp | 9 | 11 | 130 | 3 | +62 | +6 | 200.0% |
-| 74 | WEN | Wendy’s Company | 9 | 20 | 138 | 3 | +64 | +6 | 200.0% |
-| 28 | ORCL | Oracle | 25 | 60 | 42 | 9 | +14 | +16 | 177.8% |
-| 58 | EU | enCore Energy | 11 | 148 | 85 | 4 | +27 | +7 | 175.0% |
-| 51 | DJT | Trump Media & Technology Group | 13 | 26 | 86 | 5 | +35 | +8 | 160.0% |
-| 64 | SOXX | BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond | 10 | 15 | 82 | 4 | +18 | +6 | 150.0% |
-| 65 | KO | Coca-Cola | 10 | 21 | 177 | 4 | +112 | +6 | 150.0% |
-| 4 | GOOG | Alphabet (Google) | 134 | 824 | 12 | 55 | +8 | +79 | 143.6% |
-| 17 | NBIS | Nebius Group | 35 | 60 | 51 | 15 | +34 | +20 | 133.3% |
-| 48 | RDDT | Reddit | 14 | 11 | 74 | 6 | +26 | +8 | 133.3% |
-| 88 | WMT | Walmart | 7 | 15 | 175 | 3 | +87 | +4 | 133.3% |
-| 38 | SOXS | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share | 16 | 22 | 110 | 7 | +72 | +9 | 128.6% |
-| 29 | COST | Costco | 22 | 86 | 90 | 10 | +61 | +12 | 120.0% |
-| 43 | RKLB | Rocket Lab USA | 15 | 155 | 73 | 7 | +30 | +8 | 114.3% |
-| 55 | DOW | Dow | 12 | 25 | 214 | 6 | +159 | +6 | 100.0% |
-| 93 | TIL | Instil Bio | 6 | 9 | 164 | 3 | +71 | +3 | 100.0% |
+| 29 | NFLX | Netflix | 23 | 33 | 188 | 1 | +159 | +22 | 2200.0% |
+| 38 | OI | O-I Glass | 15 | 15 | 391 | 1 | +353 | +14 | 1400.0% |
+| 48 | WHR | Whirlpool | 13 | 15 | 253 | 1 | +205 | +12 | 1200.0% |
+| 75 | OG | Onion Global | 8 | 17 | 165 | 1 | +90 | +7 | 700.0% |
+| 37 | GE | General Electric | 15 | 1839 | 225 | 2 | +188 | +13 | 650.0% |
+| 85 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 7 | 8 | 514 | 1 | +429 | +6 | 600.0% |
+| 88 | TP | Ticketplus | 7 | 12 | 797 | 1 | +709 | +6 | 600.0% |
+| 32 | DELL | Dell | 18 | 28 | 125 | 3 | +93 | +15 | 500.0% |
+| 89 | AMAT | Applied Materials | 6 | 5 | 204 | 1 | +115 | +5 | 500.0% |
+| 91 | UNH | UnitedHealth | 6 | 11 | 254 | 1 | +163 | +5 | 500.0% |
+| 99 | DRS | Leonardo DRS | 6 | 44 | 713 | 1 | +614 | +5 | 500.0% |
+| 60 | CAN | Canaan | 10 | 21 | 162 | 2 | +102 | +8 | 400.0% |
+| 61 | IREN | Iris Energy | 10 | 12 | 637 | 2 | +576 | +8 | 400.0% |
+| 66 | HR | Healthcare Realty | 9 | 278 | 339 | 2 | +273 | +7 | 350.0% |
+| 51 | CAT | Caterpillar | 12 | 1909 | 211 | 3 | +160 | +9 | 300.0% |
+| 74 | VNDA | Vanda Pharmaceuticals | 8 | 16 | 582 | 2 | +508 | +6 | 300.0% |
+| 46 | RDDT | Reddit | 14 | 9 | 68 | 4 | +22 | +10 | 250.0% |
+| 78 | CMG | Chipotle Mexican Grill | 7 | 26 | 142 | 2 | +64 | +5 | 250.0% |
+| 96 | TIL | Instil Bio | 6 | 9 | 166 | 2 | +70 | +4 | 200.0% |
+| 34 | SOXS | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bear 3X Share | 17 | 24 | 87 | 6 | +53 | +11 | 183.3% |
+| 42 | VT | Vanguard Group, Inc. - Vanguard Total World Stock ETF | 14 | 28 | 132 | 5 | +90 | +9 | 180.0% |
+| 28 | PL | Planet Labs | 25 | 50 | 77 | 9 | +49 | +16 | 177.8% |
+| 55 | LINK | Interlink Electronics | 11 | 12 | 171 | 4 | +116 | +7 | 175.0% |
+| 26 | ORCL | Oracle | 25 | 62 | 47 | 10 | +21 | +15 | 150.0% |
+| 56 | KO | Coca-Cola | 10 | 24 | 182 | 4 | +126 | +6 | 150.0% |
+| 30 | COST | Costco | 22 | 97 | 80 | 9 | +50 | +13 | 144.4% |
+| 76 | WMT | Walmart | 7 | 15 | 180 | 3 | +104 | +4 | 133.3% |
+| 67 | FCF | First Commonwealth Financial Corp | 9 | 11 | 136 | 4 | +69 | +5 | 125.0% |
+| 4 | GOOG | Alphabet (Google) | 133 | 898 | 10 | 60 | +6 | +73 | 121.7% |
+| 17 | NBIS | Nebius Group | 34 | 56 | 34 | 17 | +17 | +17 | 100.0% |
