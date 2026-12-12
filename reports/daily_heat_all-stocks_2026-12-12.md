@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-12T15:39:06+00:00`
+- 抓取时间：`2026-12-12T16:06:04+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 383 | 2639 | 1 | 1008 | 0 | -625 | -62.0% |
-| 2 | SPY | SPDR S&P 500 ETF Trust | 184 | 455 | 2 | 600 | 0 | -416 | -69.3% |
-| 3 | QQQ | Invesco QQQ ETF | 80 | 241 | 3 | 195 | 0 | -115 | -59.0% |
-| 4 | GOOG | Alphabet (Google) | 78 | 232 | 7 | 106 | +3 | -28 | -26.4% |
-| 5 | MU | Micron Technology | 69 | 584 | 4 | 137 | -1 | -68 | -49.6% |
-| 6 | DTE | DTE Energy | 45 | 332 | 10 | 61 | +4 | -16 | -26.2% |
-| 7 | MSTR | MicroStrategy | 38 | 323 | 26 | 30 | +19 | +8 | 26.7% |
-| 8 | GOOGL | Alphabet (Google) | 38 | 79 | 13 | 76 | +5 | -38 | -50.0% |
-| 9 | AMD | AMD | 31 | 412 | 6 | 89 | -3 | -58 | -65.2% |
-| 10 | SPCX | SpaceX | 30 | 283 | 12 | 52 | +2 | -22 | -42.3% |
-| 11 | NFLX | Netflix | 29 | 50 | 153 | 3 | +142 | +26 | 866.7% |
-| 12 | META | Meta Platforms (Facebook) | 29 | 58 | 31 | 19 | +19 | +10 | 52.6% |
-| 13 | ORCL | Oracle | 28 | 679 | 47 | 19 | +34 | +9 | 47.4% |
-| 14 | TSLA | Tesla | 26 | 119 | 11 | 61 | -3 | -35 | -57.4% |
-| 15 | NOW | ServiceNow | 26 | 226 | 30 | 26 | +15 | 0 | 0.0% |
-| 16 | AVGO | Broadcom | 24 | 397 | 8 | 59 | -8 | -35 | -59.3% |
-| 17 | IT | Gartner | 24 | 71 | 17 | 43 | 0 | -19 | -44.2% |
-| 18 | MSFT | Microsoft | 21 | 127 | 16 | 54 | -2 | -33 | -61.1% |
-| 19 | CRWV | CoreWeave | 21 | 1366 | 45 | 17 | +26 | +4 | 23.5% |
-| 20 | SNDK | Sandisk | 17 | 30 | 20 | 28 | 0 | -11 | -39.3% |
+| 1 | NVDA | NVIDIA | 367 | 2701 | 1 | 966 | 0 | -599 | -62.0% |
+| 2 | SPY | SPDR S&P 500 ETF Trust | 178 | 459 | 2 | 570 | 0 | -392 | -68.8% |
+| 3 | QQQ | Invesco QQQ ETF | 80 | 245 | 3 | 190 | 0 | -110 | -57.9% |
+| 4 | GOOG | Alphabet (Google) | 73 | 219 | 7 | 113 | +3 | -40 | -35.4% |
+| 5 | MU | Micron Technology | 60 | 581 | 4 | 138 | -1 | -78 | -56.5% |
+| 6 | DTE | DTE Energy | 41 | 48 | 10 | 60 | +4 | -19 | -31.7% |
+| 7 | MSTR | MicroStrategy | 37 | 326 | 26 | 32 | +19 | +5 | 15.6% |
+| 8 | GOOGL | Alphabet (Google) | 35 | 73 | 13 | 80 | +5 | -45 | -56.2% |
+| 9 | AMD | AMD | 31 | 411 | 6 | 89 | -3 | -58 | -65.2% |
+| 10 | NFLX | Netflix | 29 | 48 | 153 | 3 | +143 | +26 | 866.7% |
+| 11 | ORCL | Oracle | 28 | 708 | 47 | 19 | +36 | +9 | 47.4% |
+| 12 | SPCX | SpaceX | 28 | 274 | 12 | 51 | 0 | -23 | -45.1% |
+| 13 | TSLA | Tesla | 25 | 115 | 11 | 56 | -2 | -31 | -55.4% |
+| 14 | NOW | ServiceNow | 24 | 231 | 30 | 29 | +16 | -5 | -17.2% |
+| 15 | AVGO | Broadcom | 23 | 422 | 8 | 56 | -7 | -33 | -58.9% |
+| 16 | IT | Gartner | 23 | 70 | 17 | 42 | +1 | -19 | -45.2% |
+| 17 | META | Meta Platforms (Facebook) | 23 | 43 | 31 | 19 | +14 | +4 | 21.1% |
+| 18 | MSFT | Microsoft | 21 | 129 | 16 | 58 | -2 | -37 | -63.8% |
+| 19 | CRWV | CoreWeave | 21 | 1392 | 45 | 19 | +26 | +2 | 10.5% |
+| 20 | SNDK | Sandisk | 16 | 29 | 20 | 26 | 0 | -10 | -38.5% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 29 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 10 | 319 | 535 | 1 | +506 | +9 | 900.0% |
-| 11 | NFLX | Netflix | 29 | 50 | 153 | 3 | +142 | +26 | 866.7% |
+| 29 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 10 | 352 | 535 | 1 | +506 | +9 | 900.0% |
+| 10 | NFLX | Netflix | 29 | 48 | 153 | 3 | +143 | +26 | 866.7% |
 | 34 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 9 | 32 | 565 | 1 | +531 | +8 | 800.0% |
-| 44 | DB | Deutsche Bank | 7 | 12 | 308 | 1 | +264 | +6 | 600.0% |
-| 57 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 6 | 9 | 526 | 1 | +469 | +5 | 500.0% |
-| 79 | BA | Boeing | 3 | 6 | 212 | 1 | +133 | +2 | 200.0% |
-| 86 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 23 | 540 | 1 | +454 | +2 | 200.0% |
-| 93 | ARR | ARMOUR Residential REIT | 3 | 14 | 687 | 1 | +594 | +2 | 200.0% |
+| 41 | DB | Deutsche Bank | 7 | 12 | 308 | 1 | +267 | +6 | 600.0% |
+| 56 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 6 | 9 | 526 | 1 | +470 | +5 | 500.0% |
+| 75 | ARR | ARMOUR Residential REIT | 4 | 14 | 687 | 1 | +612 | +3 | 300.0% |
+| 40 | MS | Morgan Stanley | 7 | 134 | 118 | 2 | +78 | +5 | 250.0% |
+| 85 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 24 | 540 | 1 | +455 | +2 | 200.0% |
 | 97 | IQMX | IQM Quantum Computers | 3 | 5 | 821 | 1 | +724 | +2 | 200.0% |
-| 43 | MS | Morgan Stanley | 7 | 137 | 118 | 3 | +75 | +4 | 133.3% |
-| 21 | RKLB | Rocket Lab USA | 16 | 411 | 65 | 8 | +44 | +8 | 100.0% |
-| 23 | AGI | Alamos Gold | 14 | 108 | 101 | 7 | +78 | +7 | 100.0% |
-| 50 | IBM | IBM | 6 | 6 | 130 | 3 | +80 | +3 | 100.0% |
-| 52 | NKE | Nike | 6 | 20 | 135 | 3 | +83 | +3 | 100.0% |
-| 58 | HOOD | Robinhood | 6 | 35 | 104 | 3 | +46 | +3 | 100.0% |
-| 70 | UNH | UnitedHealth | 4 | 7 | 161 | 2 | +91 | +2 | 100.0% |
-| 71 | WB | Weibo | 4 | 11 | 311 | 2 | +240 | +2 | 100.0% |
+| 21 | AGI | Alamos Gold | 14 | 106 | 101 | 7 | +80 | +7 | 100.0% |
+| 49 | IBM | IBM | 6 | 6 | 130 | 3 | +81 | +3 | 100.0% |
+| 51 | NKE | Nike | 6 | 22 | 135 | 3 | +84 | +3 | 100.0% |
+| 69 | ICE | Intercontinental Exchange | 4 | 31 | 134 | 2 | +65 | +2 | 100.0% |
+| 70 | WB | Weibo | 4 | 9 | 311 | 2 | +241 | +2 | 100.0% |
 | 76 | SELF | Global Self Storage | 4 | -16 | 203 | 2 | +127 | +2 | 100.0% |
-| 12 | META | Meta Platforms (Facebook) | 29 | 58 | 31 | 19 | +19 | +10 | 52.6% |
-| 32 | NET | Cloudflare | 9 | 14 | 89 | 6 | +57 | +3 | 50.0% |
+| 100 | BA | Boeing | 2 | 5 | 212 | 1 | +112 | +1 | 100.0% |
+| 64 | IWM | BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000 | 5 | 8 | 124 | 3 | +60 | +2 | 66.7% |
+| 66 | HOOD | Robinhood | 5 | 34 | 104 | 3 | +38 | +2 | 66.7% |
+| 79 | UNH | UnitedHealth | 3 | 6 | 161 | 2 | +82 | +1 | 50.0% |
+| 88 | LCID | Lucid Motors | 3 | 3 | 150 | 2 | +62 | +1 | 50.0% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
 | 97 | IQMX | IQM Quantum Computers | 3 | 5 | 821 | 1 | +724 | +2 | 200.0% |
-| 93 | ARR | ARMOUR Residential REIT | 3 | 14 | 687 | 1 | +594 | +2 | 200.0% |
+| 75 | ARR | ARMOUR Residential REIT | 4 | 14 | 687 | 1 | +612 | +3 | 300.0% |
 | 34 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 9 | 32 | 565 | 1 | +531 | +8 | 800.0% |
-| 29 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 10 | 319 | 535 | 1 | +506 | +9 | 900.0% |
-| 57 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 6 | 9 | 526 | 1 | +469 | +5 | 500.0% |
-| 86 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 23 | 540 | 1 | +454 | +2 | 200.0% |
-| 44 | DB | Deutsche Bank | 7 | 12 | 308 | 1 | +264 | +6 | 600.0% |
-| 71 | WB | Weibo | 4 | 11 | 311 | 2 | +240 | +2 | 100.0% |
-| 11 | NFLX | Netflix | 29 | 50 | 153 | 3 | +142 | +26 | 866.7% |
-| 79 | BA | Boeing | 3 | 6 | 212 | 1 | +133 | +2 | 200.0% |
+| 29 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 10 | 352 | 535 | 1 | +506 | +9 | 900.0% |
+| 56 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 6 | 9 | 526 | 1 | +470 | +5 | 500.0% |
+| 85 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 24 | 540 | 1 | +455 | +2 | 200.0% |
+| 41 | DB | Deutsche Bank | 7 | 12 | 308 | 1 | +267 | +6 | 600.0% |
+| 70 | WB | Weibo | 4 | 9 | 311 | 2 | +241 | +2 | 100.0% |
+| 10 | NFLX | Netflix | 29 | 48 | 153 | 3 | +143 | +26 | 866.7% |
 | 76 | SELF | Global Self Storage | 4 | -16 | 203 | 2 | +127 | +2 | 100.0% |
-| 95 | PR | Permian Resources | 3 | 5 | 196 | 3 | +101 | 0 | 0.0% |
-| 70 | UNH | UnitedHealth | 4 | 7 | 161 | 2 | +91 | +2 | 100.0% |
-| 52 | NKE | Nike | 6 | 20 | 135 | 3 | +83 | +3 | 100.0% |
-| 50 | IBM | IBM | 6 | 6 | 130 | 3 | +80 | +3 | 100.0% |
-| 47 | IREN | Iris Energy | 7 | 13 | 126 | 8 | +79 | -1 | -12.5% |
-| 23 | AGI | Alamos Gold | 14 | 108 | 101 | 7 | +78 | +7 | 100.0% |
-| 43 | MS | Morgan Stanley | 7 | 137 | 118 | 3 | +75 | +4 | 133.3% |
-| 69 | ICE | Intercontinental Exchange | 4 | 27 | 134 | 3 | +65 | +1 | 33.3% |
-| 88 | GNE | Genie Energy | 3 | 2 | 152 | - | +64 | - | - |
+| 100 | BA | Boeing | 2 | 5 | 212 | 1 | +112 | +1 | 100.0% |
+| 94 | PR | Permian Resources | 3 | 6 | 196 | 3 | +102 | 0 | 0.0% |
+| 51 | NKE | Nike | 6 | 22 | 135 | 3 | +84 | +3 | 100.0% |
+| 79 | UNH | UnitedHealth | 3 | 6 | 161 | 2 | +82 | +1 | 50.0% |
+| 45 | IREN | Iris Energy | 7 | 13 | 126 | 9 | +81 | -2 | -22.2% |
+| 49 | IBM | IBM | 6 | 6 | 130 | 3 | +81 | +3 | 100.0% |
+| 21 | AGI | Alamos Gold | 14 | 106 | 101 | 7 | +80 | +7 | 100.0% |
+| 40 | MS | Morgan Stanley | 7 | 134 | 118 | 2 | +78 | +5 | 250.0% |
+| 69 | ICE | Intercontinental Exchange | 4 | 31 | 134 | 2 | +65 | +2 | 100.0% |
+| 87 | GNE | Genie Energy | 3 | 2 | 152 | 3 | +65 | 0 | 0.0% |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,21 +87,19 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 29 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 10 | 319 | 535 | 1 | +506 | +9 | 900.0% |
-| 11 | NFLX | Netflix | 29 | 50 | 153 | 3 | +142 | +26 | 866.7% |
+| 29 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 10 | 352 | 535 | 1 | +506 | +9 | 900.0% |
+| 10 | NFLX | Netflix | 29 | 48 | 153 | 3 | +143 | +26 | 866.7% |
 | 34 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 9 | 32 | 565 | 1 | +531 | +8 | 800.0% |
-| 44 | DB | Deutsche Bank | 7 | 12 | 308 | 1 | +264 | +6 | 600.0% |
-| 57 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 6 | 9 | 526 | 1 | +469 | +5 | 500.0% |
-| 79 | BA | Boeing | 3 | 6 | 212 | 1 | +133 | +2 | 200.0% |
-| 86 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 23 | 540 | 1 | +454 | +2 | 200.0% |
-| 93 | ARR | ARMOUR Residential REIT | 3 | 14 | 687 | 1 | +594 | +2 | 200.0% |
+| 41 | DB | Deutsche Bank | 7 | 12 | 308 | 1 | +267 | +6 | 600.0% |
+| 56 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 6 | 9 | 526 | 1 | +470 | +5 | 500.0% |
+| 75 | ARR | ARMOUR Residential REIT | 4 | 14 | 687 | 1 | +612 | +3 | 300.0% |
+| 40 | MS | Morgan Stanley | 7 | 134 | 118 | 2 | +78 | +5 | 250.0% |
+| 85 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 24 | 540 | 1 | +455 | +2 | 200.0% |
 | 97 | IQMX | IQM Quantum Computers | 3 | 5 | 821 | 1 | +724 | +2 | 200.0% |
-| 43 | MS | Morgan Stanley | 7 | 137 | 118 | 3 | +75 | +4 | 133.3% |
-| 21 | RKLB | Rocket Lab USA | 16 | 411 | 65 | 8 | +44 | +8 | 100.0% |
-| 23 | AGI | Alamos Gold | 14 | 108 | 101 | 7 | +78 | +7 | 100.0% |
-| 50 | IBM | IBM | 6 | 6 | 130 | 3 | +80 | +3 | 100.0% |
-| 52 | NKE | Nike | 6 | 20 | 135 | 3 | +83 | +3 | 100.0% |
-| 58 | HOOD | Robinhood | 6 | 35 | 104 | 3 | +46 | +3 | 100.0% |
-| 70 | UNH | UnitedHealth | 4 | 7 | 161 | 2 | +91 | +2 | 100.0% |
-| 71 | WB | Weibo | 4 | 11 | 311 | 2 | +240 | +2 | 100.0% |
+| 21 | AGI | Alamos Gold | 14 | 106 | 101 | 7 | +80 | +7 | 100.0% |
+| 49 | IBM | IBM | 6 | 6 | 130 | 3 | +81 | +3 | 100.0% |
+| 51 | NKE | Nike | 6 | 22 | 135 | 3 | +84 | +3 | 100.0% |
+| 69 | ICE | Intercontinental Exchange | 4 | 31 | 134 | 2 | +65 | +2 | 100.0% |
+| 70 | WB | Weibo | 4 | 9 | 311 | 2 | +241 | +2 | 100.0% |
 | 76 | SELF | Global Self Storage | 4 | -16 | 203 | 2 | +127 | +2 | 100.0% |
+| 100 | BA | Boeing | 2 | 5 | 212 | 1 | +112 | +1 | 100.0% |
