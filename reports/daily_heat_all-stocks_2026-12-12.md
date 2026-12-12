@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-12T16:57:35+00:00`
+- 抓取时间：`2026-12-12T17:23:15+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 293 | 2593 | 1 | 978 | 0 | -685 | -70.0% |
-| 2 | SPY | SPDR S&P 500 ETF Trust | 157 | 414 | 2 | 558 | 0 | -401 | -71.9% |
-| 3 | GOOG | Alphabet (Google) | 65 | 200 | 7 | 112 | +4 | -47 | -42.0% |
-| 4 | QQQ | Invesco QQQ ETF | 62 | 216 | 3 | 185 | -1 | -123 | -66.5% |
-| 5 | MU | Micron Technology | 53 | 581 | 4 | 144 | -1 | -91 | -63.2% |
-| 6 | DTE | DTE Energy | 37 | 40 | 10 | 61 | +4 | -24 | -39.3% |
-| 7 | MSTR | MicroStrategy | 36 | 331 | 26 | 32 | +19 | +4 | 12.5% |
-| 8 | ORCL | Oracle | 32 | 745 | 39 | 18 | +31 | +14 | 77.8% |
-| 9 | GOOGL | Alphabet (Google) | 30 | 59 | 11 | 83 | +2 | -53 | -63.9% |
-| 10 | NFLX | Netflix | 28 | 49 | 158 | 3 | +148 | +25 | 833.3% |
-| 11 | SPCX | SpaceX | 27 | 278 | 13 | 51 | +2 | -24 | -47.1% |
-| 12 | AMD | AMD | 24 | 427 | 6 | 89 | -6 | -65 | -73.0% |
-| 13 | NOW | ServiceNow | 24 | 242 | 30 | 29 | +17 | -5 | -17.2% |
-| 14 | IT | Gartner | 23 | 69 | 17 | 43 | +3 | -20 | -46.5% |
-| 15 | TSLA | Tesla | 21 | 112 | 12 | 55 | -3 | -34 | -61.8% |
-| 16 | AVGO | Broadcom | 21 | 429 | 8 | 59 | -8 | -38 | -64.4% |
-| 17 | MSFT | Microsoft | 20 | 134 | 15 | 57 | -2 | -37 | -64.9% |
-| 18 | CRWV | CoreWeave | 20 | 1430 | 45 | 18 | +27 | +2 | 11.1% |
-| 19 | META | Meta Platforms (Facebook) | 19 | 38 | 35 | 24 | +16 | -5 | -20.8% |
-| 20 | SNDK | Sandisk | 15 | 32 | 20 | 27 | 0 | -12 | -44.4% |
+| 1 | NVDA | NVIDIA | 278 | 2602 | 1 | 980 | 0 | -702 | -71.6% |
+| 2 | SPY | SPDR S&P 500 ETF Trust | 153 | 413 | 2 | 538 | 0 | -385 | -71.6% |
+| 3 | GOOG | Alphabet (Google) | 64 | 198 | 7 | 115 | +4 | -51 | -44.3% |
+| 4 | QQQ | Invesco QQQ ETF | 61 | 218 | 3 | 182 | -1 | -121 | -66.5% |
+| 5 | MU | Micron Technology | 48 | 596 | 4 | 141 | -1 | -93 | -66.0% |
+| 6 | MSTR | MicroStrategy | 36 | 333 | 26 | 32 | +20 | +4 | 12.5% |
+| 7 | DTE | DTE Energy | 33 | 41 | 11 | 63 | +4 | -30 | -47.6% |
+| 8 | ORCL | Oracle | 32 | 749 | 34 | 18 | +26 | +14 | 77.8% |
+| 9 | GOOGL | Alphabet (Google) | 29 | 53 | 10 | 83 | +1 | -54 | -65.1% |
+| 10 | NFLX | Netflix | 28 | 49 | 158 | 4 | +148 | +24 | 600.0% |
+| 11 | SPCX | SpaceX | 28 | 281 | 13 | 48 | +2 | -20 | -41.7% |
+| 12 | NOW | ServiceNow | 24 | 253 | 25 | 29 | +13 | -5 | -17.2% |
+| 13 | TSLA | Tesla | 21 | 112 | 12 | 51 | -1 | -30 | -58.8% |
+| 14 | AMD | AMD | 21 | 459 | 6 | 93 | -8 | -72 | -77.4% |
+| 15 | IT | Gartner | 21 | 65 | 17 | 43 | +2 | -22 | -51.2% |
+| 16 | MSFT | Microsoft | 20 | 137 | 15 | 59 | -1 | -39 | -66.1% |
+| 17 | CRWV | CoreWeave | 20 | 1460 | 53 | 19 | +36 | +1 | 5.3% |
+| 18 | AVGO | Broadcom | 19 | 449 | 8 | 55 | -10 | -36 | -65.5% |
+| 19 | META | Meta Platforms (Facebook) | 17 | 37 | 33 | 27 | +14 | -10 | -37.0% |
+| 20 | AGI | Alamos Gold | 14 | 113 | 100 | 5 | +80 | +9 | 180.0% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 24 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 11 | 410 | 537 | 1 | +513 | +10 | 1000.0% |
-| 10 | NFLX | Netflix | 28 | 49 | 158 | 3 | +148 | +25 | 833.3% |
-| 36 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 8 | 32 | 568 | 1 | +532 | +7 | 700.0% |
-| 44 | DB | Deutsche Bank | 7 | 12 | 306 | 1 | +262 | +6 | 600.0% |
-| 48 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 7 | 10 | 527 | 1 | +479 | +6 | 600.0% |
-| 58 | ARR | ARMOUR Residential REIT | 5 | 15 | 691 | 1 | +633 | +4 | 400.0% |
-| 43 | MS | Morgan Stanley | 7 | 139 | 113 | 2 | +70 | +5 | 250.0% |
-| 84 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 27 | 542 | 1 | +458 | +2 | 200.0% |
-| 91 | IQMX | IQM Quantum Computers | 3 | 5 | 823 | 1 | +732 | +2 | 200.0% |
-| 54 | WB | Weibo | 5 | 11 | 309 | 2 | +255 | +3 | 150.0% |
-| 21 | AGI | Alamos Gold | 14 | 107 | 101 | 7 | +80 | +7 | 100.0% |
-| 50 | NKE | Nike | 6 | 22 | 136 | 3 | +86 | +3 | 100.0% |
-| 71 | SELF | Global Self Storage | 4 | -16 | 200 | 2 | +129 | +2 | 100.0% |
-| 93 | BA | Boeing | 2 | 5 | 209 | 1 | +116 | +1 | 100.0% |
-| 97 | CRM | Salesforce | 2 | 6 | 281 | 1 | +184 | +1 | 100.0% |
-| 99 | THC | Tenet Healthcare | 2 | 10 | 369 | 1 | +270 | +1 | 100.0% |
-| 8 | ORCL | Oracle | 32 | 745 | 39 | 18 | +31 | +14 | 77.8% |
-| 29 | NET | Cloudflare | 9 | 14 | 88 | 6 | +59 | +3 | 50.0% |
-| 75 | ICE | Intercontinental Exchange | 3 | 30 | 135 | 2 | +60 | +1 | 50.0% |
-| 86 | LCID | Lucid Motors | 3 | 3 | 151 | 2 | +65 | +1 | 50.0% |
+| 24 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 11 | 410 | 535 | 1 | +511 | +10 | 1000.0% |
+| 34 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 8 | 32 | 567 | 1 | +533 | +7 | 700.0% |
+| 10 | NFLX | Netflix | 28 | 49 | 158 | 4 | +148 | +24 | 600.0% |
+| 40 | MS | Morgan Stanley | 7 | 141 | 168 | 1 | +128 | +6 | 600.0% |
+| 41 | DB | Deutsche Bank | 7 | 14 | 304 | 1 | +263 | +6 | 600.0% |
+| 47 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 7 | 10 | 525 | 1 | +478 | +6 | 600.0% |
+| 58 | ARR | ARMOUR Residential REIT | 5 | 14 | 690 | 1 | +632 | +4 | 400.0% |
+| 83 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 26 | 540 | 1 | +457 | +2 | 200.0% |
+| 85 | LCID | Lucid Motors | 3 | 3 | 152 | 1 | +67 | +2 | 200.0% |
+| 89 | IQMX | IQM Quantum Computers | 3 | 5 | 822 | 1 | +733 | +2 | 200.0% |
+| 20 | AGI | Alamos Gold | 14 | 113 | 100 | 5 | +80 | +9 | 180.0% |
+| 53 | WB | Weibo | 5 | 11 | 306 | 2 | +253 | +3 | 150.0% |
+| 50 | NKE | Nike | 6 | 23 | 137 | 3 | +87 | +3 | 100.0% |
+| 68 | SELF | Global Self Storage | 4 | -16 | 197 | 2 | +129 | +2 | 100.0% |
+| 91 | BA | Boeing | 2 | 5 | 206 | 1 | +115 | +1 | 100.0% |
+| 93 | MO | Altria Group | 2 | 137 | 161 | 1 | +68 | +1 | 100.0% |
+| 95 | CRM | Salesforce | 2 | 6 | 279 | 1 | +184 | +1 | 100.0% |
+| 97 | THC | Tenet Healthcare | 2 | 10 | 369 | 1 | +272 | +1 | 100.0% |
+| 28 | NET | Cloudflare | 9 | 14 | 99 | 5 | +71 | +4 | 80.0% |
+| 8 | ORCL | Oracle | 32 | 749 | 34 | 18 | +26 | +14 | 77.8% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 91 | IQMX | IQM Quantum Computers | 3 | 5 | 823 | 1 | +732 | +2 | 200.0% |
-| 58 | ARR | ARMOUR Residential REIT | 5 | 15 | 691 | 1 | +633 | +4 | 400.0% |
-| 36 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 8 | 32 | 568 | 1 | +532 | +7 | 700.0% |
-| 24 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 11 | 410 | 537 | 1 | +513 | +10 | 1000.0% |
-| 48 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 7 | 10 | 527 | 1 | +479 | +6 | 600.0% |
-| 84 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 27 | 542 | 1 | +458 | +2 | 200.0% |
-| 99 | THC | Tenet Healthcare | 2 | 10 | 369 | 1 | +270 | +1 | 100.0% |
-| 44 | DB | Deutsche Bank | 7 | 12 | 306 | 1 | +262 | +6 | 600.0% |
-| 54 | WB | Weibo | 5 | 11 | 309 | 2 | +255 | +3 | 150.0% |
-| 97 | CRM | Salesforce | 2 | 6 | 281 | 1 | +184 | +1 | 100.0% |
-| 10 | NFLX | Netflix | 28 | 49 | 158 | 3 | +148 | +25 | 833.3% |
-| 96 | GL | Globe Life | 2 | 9 | 243 | 2 | +147 | 0 | 0.0% |
-| 71 | SELF | Global Self Storage | 4 | -16 | 200 | 2 | +129 | +2 | 100.0% |
-| 93 | BA | Boeing | 2 | 5 | 209 | 1 | +116 | +1 | 100.0% |
-| 50 | NKE | Nike | 6 | 22 | 136 | 3 | +86 | +3 | 100.0% |
-| 21 | AGI | Alamos Gold | 14 | 107 | 101 | 7 | +80 | +7 | 100.0% |
-| 60 | IBM | IBM | 4 | 4 | 131 | 4 | +71 | 0 | 0.0% |
-| 43 | MS | Morgan Stanley | 7 | 139 | 113 | 2 | +70 | +5 | 250.0% |
-| 57 | HOOD | Robinhood | 5 | 35 | 124 | 4 | +67 | +1 | 25.0% |
-| 95 | MO | Altria Group | 2 | 136 | 161 | 2 | +66 | 0 | 0.0% |
+| 89 | IQMX | IQM Quantum Computers | 3 | 5 | 822 | 1 | +733 | +2 | 200.0% |
+| 58 | ARR | ARMOUR Residential REIT | 5 | 14 | 690 | 1 | +632 | +4 | 400.0% |
+| 34 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 8 | 32 | 567 | 1 | +533 | +7 | 700.0% |
+| 24 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 11 | 410 | 535 | 1 | +511 | +10 | 1000.0% |
+| 47 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 7 | 10 | 525 | 1 | +478 | +6 | 600.0% |
+| 83 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 26 | 540 | 1 | +457 | +2 | 200.0% |
+| 97 | THC | Tenet Healthcare | 2 | 10 | 369 | 1 | +272 | +1 | 100.0% |
+| 41 | DB | Deutsche Bank | 7 | 14 | 304 | 1 | +263 | +6 | 600.0% |
+| 53 | WB | Weibo | 5 | 11 | 306 | 2 | +253 | +3 | 150.0% |
+| 95 | CRM | Salesforce | 2 | 6 | 279 | 1 | +184 | +1 | 100.0% |
+| 10 | NFLX | Netflix | 28 | 49 | 158 | 4 | +148 | +24 | 600.0% |
+| 68 | SELF | Global Self Storage | 4 | -16 | 197 | 2 | +129 | +2 | 100.0% |
+| 40 | MS | Morgan Stanley | 7 | 141 | 168 | 1 | +128 | +6 | 600.0% |
+| 91 | BA | Boeing | 2 | 5 | 206 | 1 | +115 | +1 | 100.0% |
+| 50 | NKE | Nike | 6 | 23 | 137 | 3 | +87 | +3 | 100.0% |
+| 20 | AGI | Alamos Gold | 14 | 113 | 100 | 5 | +80 | +9 | 180.0% |
+| 59 | IBM | IBM | 4 | 4 | 133 | 3 | +74 | +1 | 33.3% |
+| 99 | GRPN | Groupon | 2 | 2 | 172 | - | +73 | - | - |
+| 28 | NET | Cloudflare | 9 | 14 | 99 | 5 | +71 | +4 | 80.0% |
+| 56 | HOOD | Robinhood | 5 | 35 | 125 | 4 | +69 | +1 | 25.0% |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,19 +87,21 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 24 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 11 | 410 | 537 | 1 | +513 | +10 | 1000.0% |
-| 10 | NFLX | Netflix | 28 | 49 | 158 | 3 | +148 | +25 | 833.3% |
-| 36 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 8 | 32 | 568 | 1 | +532 | +7 | 700.0% |
-| 44 | DB | Deutsche Bank | 7 | 12 | 306 | 1 | +262 | +6 | 600.0% |
-| 48 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 7 | 10 | 527 | 1 | +479 | +6 | 600.0% |
-| 58 | ARR | ARMOUR Residential REIT | 5 | 15 | 691 | 1 | +633 | +4 | 400.0% |
-| 43 | MS | Morgan Stanley | 7 | 139 | 113 | 2 | +70 | +5 | 250.0% |
-| 84 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 27 | 542 | 1 | +458 | +2 | 200.0% |
-| 91 | IQMX | IQM Quantum Computers | 3 | 5 | 823 | 1 | +732 | +2 | 200.0% |
-| 54 | WB | Weibo | 5 | 11 | 309 | 2 | +255 | +3 | 150.0% |
-| 21 | AGI | Alamos Gold | 14 | 107 | 101 | 7 | +80 | +7 | 100.0% |
-| 50 | NKE | Nike | 6 | 22 | 136 | 3 | +86 | +3 | 100.0% |
-| 71 | SELF | Global Self Storage | 4 | -16 | 200 | 2 | +129 | +2 | 100.0% |
-| 93 | BA | Boeing | 2 | 5 | 209 | 1 | +116 | +1 | 100.0% |
-| 97 | CRM | Salesforce | 2 | 6 | 281 | 1 | +184 | +1 | 100.0% |
-| 99 | THC | Tenet Healthcare | 2 | 10 | 369 | 1 | +270 | +1 | 100.0% |
+| 24 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 11 | 410 | 535 | 1 | +511 | +10 | 1000.0% |
+| 34 | QQQM | Invesco Exchange-Traded Fund Trust II - Invesco NASDAQ 100 ETF | 8 | 32 | 567 | 1 | +533 | +7 | 700.0% |
+| 10 | NFLX | Netflix | 28 | 49 | 158 | 4 | +148 | +24 | 600.0% |
+| 40 | MS | Morgan Stanley | 7 | 141 | 168 | 1 | +128 | +6 | 600.0% |
+| 41 | DB | Deutsche Bank | 7 | 14 | 304 | 1 | +263 | +6 | 600.0% |
+| 47 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 7 | 10 | 525 | 1 | +478 | +6 | 600.0% |
+| 58 | ARR | ARMOUR Residential REIT | 5 | 14 | 690 | 1 | +632 | +4 | 400.0% |
+| 83 | TBF | ProShares Trust - ProShares Short 20+ Year Treasury | 3 | 26 | 540 | 1 | +457 | +2 | 200.0% |
+| 85 | LCID | Lucid Motors | 3 | 3 | 152 | 1 | +67 | +2 | 200.0% |
+| 89 | IQMX | IQM Quantum Computers | 3 | 5 | 822 | 1 | +733 | +2 | 200.0% |
+| 20 | AGI | Alamos Gold | 14 | 113 | 100 | 5 | +80 | +9 | 180.0% |
+| 53 | WB | Weibo | 5 | 11 | 306 | 2 | +253 | +3 | 150.0% |
+| 50 | NKE | Nike | 6 | 23 | 137 | 3 | +87 | +3 | 100.0% |
+| 68 | SELF | Global Self Storage | 4 | -16 | 197 | 2 | +129 | +2 | 100.0% |
+| 91 | BA | Boeing | 2 | 5 | 206 | 1 | +115 | +1 | 100.0% |
+| 93 | MO | Altria Group | 2 | 137 | 161 | 1 | +68 | +1 | 100.0% |
+| 95 | CRM | Salesforce | 2 | 6 | 279 | 1 | +184 | +1 | 100.0% |
+| 97 | THC | Tenet Healthcare | 2 | 10 | 369 | 1 | +272 | +1 | 100.0% |
