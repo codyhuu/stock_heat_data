@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-13T14:29:56+00:00`
+- 抓取时间：`2026-12-13T16:03:53+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 99 | 455 | 1 | 466 | 0 | -367 | -78.8% |
-| 2 | SPY | SPDR S&P 500 ETF Trust | 47 | 114 | 2 | 223 | 0 | -176 | -78.9% |
-| 3 | QQQ | Invesco QQQ ETF | 42 | 642 | 5 | 90 | +2 | -48 | -53.3% |
-| 4 | MU | Micron Technology | 27 | 73 | 4 | 102 | 0 | -75 | -73.5% |
-| 5 | ORCL | Oracle | 19 | 51 | 16 | 28 | +11 | -9 | -32.1% |
-| 6 | VOO | Vanguard S&P 500 ETF | 15 | 54 | 27 | 14 | +21 | +1 | 7.1% |
-| 7 | TSLA | Tesla | 13 | 79 | 12 | 33 | +5 | -20 | -60.6% |
-| 8 | CRWV | CoreWeave | 13 | 65 | 21 | 26 | +13 | -13 | -50.0% |
-| 9 | AMD | AMD | 12 | 18 | 8 | 38 | -1 | -26 | -68.4% |
-| 10 | DTE | DTE Energy | 12 | 252 | 7 | 57 | -3 | -45 | -78.9% |
-| 11 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 11 | 32 | 83 | 8 | +72 | +3 | 37.5% |
-| 12 | RKLB | Rocket Lab USA | 11 | 259 | 28 | 16 | +16 | -5 | -31.2% |
-| 13 | SPCX | SpaceX | 10 | 21 | 17 | 31 | +4 | -21 | -67.7% |
-| 14 | VTI | Vanguard Total Stock Market ETF | 10 | 175 | 68 | 5 | +54 | +5 | 100.0% |
-| 15 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 10 | 48 | 86 | 4 | +71 | +6 | 150.0% |
-| 16 | AM | Antero Midstream | 8 | 83 | 24 | 15 | +8 | -7 | -46.7% |
-| 17 | YOU | CLEAR Secure | 8 | 31 | 32 | 11 | +15 | -3 | -27.3% |
-| 18 | ASTS | AST SpaceMobile | 8 | 38 | 38 | 12 | +20 | -4 | -33.3% |
-| 19 | LINK | Interlink Electronics | 8 | 11 | 37 | 12 | +18 | -4 | -33.3% |
-| 20 | MSFT | Microsoft | 7 | 46 | 10 | 31 | -10 | -24 | -77.4% |
+| 1 | NVDA | NVIDIA | 106 | 627 | 1 | 388 | 0 | -282 | -72.7% |
+| 2 | SPY | SPDR S&P 500 ETF Trust | 47 | 112 | 2 | 188 | 0 | -141 | -75.0% |
+| 3 | QQQ | Invesco QQQ ETF | 37 | 659 | 5 | 82 | +2 | -45 | -54.9% |
+| 4 | MU | Micron Technology | 26 | 71 | 4 | 71 | 0 | -45 | -63.4% |
+| 5 | ORCL | Oracle | 20 | 50 | 17 | 28 | +12 | -8 | -28.6% |
+| 6 | DTE | DTE Energy | 16 | 264 | 7 | 45 | +1 | -29 | -64.4% |
+| 7 | VOO | Vanguard S&P 500 ETF | 16 | 69 | 30 | 14 | +23 | +2 | 14.3% |
+| 8 | VTI | Vanguard Total Stock Market ETF | 16 | 283 | 69 | 6 | +61 | +10 | 166.7% |
+| 9 | TSLA | Tesla | 15 | 79 | 12 | 26 | +3 | -11 | -42.3% |
+| 10 | RKLB | Rocket Lab USA | 13 | 331 | 27 | 16 | +17 | -3 | -18.8% |
+| 11 | CRWV | CoreWeave | 13 | 142 | 21 | 21 | +10 | -8 | -38.1% |
+| 12 | AMD | AMD | 10 | 12 | 8 | 32 | -4 | -22 | -68.8% |
+| 13 | AAA | Listed Funds Trust - AAF First Priority CLO Bond ETF | 10 | 23 | 70 | 10 | +57 | 0 | 0.0% |
+| 14 | ASTS | AST SpaceMobile | 10 | 108 | 38 | 12 | +24 | -2 | -16.7% |
+| 15 | SPCX | SpaceX | 9 | 19 | 15 | 32 | 0 | -23 | -71.9% |
+| 16 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 9 | 40 | 85 | 2 | +69 | +7 | 350.0% |
+| 17 | LINK | Interlink Electronics | 9 | 12 | 36 | 10 | +19 | -1 | -10.0% |
+| 18 | AGI | Alamos Gold | 8 | 16 | 28 | 14 | +10 | -6 | -42.9% |
+| 19 | AAPL | Apple | 7 | -2 | 31 | 7 | +12 | 0 | 0.0% |
+| 20 | GOOG | Alphabet (Google) | 7 | 11 | 3 | 81 | -17 | -74 | -91.4% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 29 | RMD | ResMed | 5 | 22 | 228 | 1 | +199 | +4 | 400.0% |
-| 37 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 5 | 8 | 512 | 1 | +475 | +4 | 400.0% |
-| 44 | JPM | JPMorgan Chase | 4 | 13 | 242 | 1 | +198 | +3 | 300.0% |
-| 45 | LULU | lululemon athletica | 4 | 10 | 291 | 1 | +246 | +3 | 300.0% |
-| 46 | CCC | Clarivate | 4 | 37 | 402 | 1 | +356 | +3 | 300.0% |
-| 49 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 4 | 49 | 470 | 1 | +421 | +3 | 300.0% |
-| 26 | RR | Richtech Robotics | 6 | 11 | 117 | 2 | +91 | +4 | 200.0% |
-| 58 | CME | CME Group | 3 | 5 | 188 | 1 | +130 | +2 | 200.0% |
-| 59 | DOW | Dow | 3 | 15 | 126 | 1 | +67 | +2 | 200.0% |
-| 61 | BB | BlackBerry | 3 | 20 | 134 | 1 | +73 | +2 | 200.0% |
-| 15 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 10 | 48 | 86 | 4 | +71 | +6 | 150.0% |
-| 28 | ES | Eversource Energy | 5 | 7 | 127 | 2 | +99 | +3 | 150.0% |
-| 34 | SMH | VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF | 5 | 29 | 136 | 2 | +102 | +3 | 150.0% |
-| 36 | CMBS | BlackRock Institutional Trust Company N.A. - BTC iShares CMBS ETF | 5 | 16 | 511 | 2 | +475 | +3 | 150.0% |
-| 14 | VTI | Vanguard Total Stock Market ETF | 10 | 175 | 68 | 5 | +54 | +5 | 100.0% |
-| 48 | SOXX | BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond | 4 | 14 | 137 | 2 | +89 | +2 | 100.0% |
-| 65 | GM | General Motors | 2 | 6 | 200 | 1 | +135 | +1 | 100.0% |
-| 73 | TX | Ternium | 2 | 9 | 340 | 1 | +267 | +1 | 100.0% |
-| 74 | TTM | Tata Motors | 2 | 4 | 359 | 1 | +285 | +1 | 100.0% |
-| 75 | BYD | Boyd Gaming | 2 | 5 | 415 | 1 | +340 | +1 | 100.0% |
+| 29 | ES | Eversource Energy | 5 | 7 | 119 | 1 | +90 | +4 | 400.0% |
+| 30 | RMD | ResMed | 5 | 23 | 223 | 1 | +193 | +4 | 400.0% |
+| 34 | SMH | VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF | 5 | 29 | 126 | 1 | +92 | +4 | 400.0% |
+| 35 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 5 | 52 | 466 | 1 | +431 | +4 | 400.0% |
+| 16 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 9 | 40 | 85 | 2 | +69 | +7 | 350.0% |
+| 27 | RR | Richtech Robotics | 6 | 11 | 112 | 2 | +85 | +4 | 200.0% |
+| 48 | CME | CME Group | 3 | 5 | 182 | 1 | +134 | +2 | 200.0% |
+| 49 | DOW | Dow | 3 | 14 | 188 | 1 | +139 | +2 | 200.0% |
+| 52 | CCC | Clarivate | 3 | 34 | 397 | 1 | +345 | +2 | 200.0% |
+| 55 | APLD | Applied Blockchain | 3 | 102 | 143 | 1 | +88 | +2 | 200.0% |
+| 8 | VTI | Vanguard Total Stock Market ETF | 16 | 283 | 69 | 6 | +61 | +10 | 166.7% |
+| 26 | API | Agora.io | 6 | 8 | 88 | 3 | +62 | +3 | 100.0% |
+| 43 | CD | Chindata | 4 | 35 | 87 | 2 | +44 | +2 | 100.0% |
+| 59 | GM | General Motors | 2 | 7 | 195 | 1 | +136 | +1 | 100.0% |
+| 66 | BB | BlackBerry | 2 | 11 | 412 | 1 | +346 | +1 | 100.0% |
+| 68 | TLH | BlackRock Institutional Trust Company N.A. - BTC iShares 10-20 Year Tr | 2 | 5 | 495 | 1 | +427 | +1 | 100.0% |
+| 70 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 2 | 9 | 518 | 1 | +448 | +1 | 100.0% |
+| 72 | LOVE | LoveSac | 2 | 24 | 557 | 1 | +485 | +1 | 100.0% |
+| 73 | CASH | Meta Financial Group | 2 | 4 | 130 | 1 | +57 | +1 | 100.0% |
+| 75 | OPEN | Opendoor | 2 | -6 | 577 | 1 | +502 | +1 | 100.0% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 90 | SMC | Summit Midstream | 2 | -2 | 814 | - | +724 | - | - |
-| 89 | OSS | One Stop Systems | 2 | 4 | 737 | 1 | +648 | +1 | 100.0% |
-| 87 | MOVE | Movano | 2 | 12 | 727 | 1 | +640 | +1 | 100.0% |
-| 84 | FA | First Advantage | 2 | 3 | 668 | 1 | +584 | +1 | 100.0% |
-| 82 | OPEN | Opendoor | 2 | -6 | 585 | 1 | +503 | +1 | 100.0% |
-| 79 | LOVE | LoveSac | 2 | 24 | 564 | 1 | +485 | +1 | 100.0% |
-| 36 | CMBS | BlackRock Institutional Trust Company N.A. - BTC iShares CMBS ETF | 5 | 16 | 511 | 2 | +475 | +3 | 150.0% |
-| 37 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 5 | 8 | 512 | 1 | +475 | +4 | 400.0% |
-| 78 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 2 | 9 | 524 | 1 | +446 | +1 | 100.0% |
-| 33 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 5 | 16 | 460 | 3 | +427 | +2 | 66.7% |
-| 77 | TLH | BlackRock Institutional Trust Company N.A. - BTC iShares 10-20 Year Tr | 2 | 5 | 499 | 1 | +422 | +1 | 100.0% |
-| 49 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 4 | 49 | 470 | 1 | +421 | +3 | 300.0% |
-| 46 | CCC | Clarivate | 4 | 37 | 402 | 1 | +356 | +3 | 300.0% |
-| 75 | BYD | Boyd Gaming | 2 | 5 | 415 | 1 | +340 | +1 | 100.0% |
-| 74 | TTM | Tata Motors | 2 | 4 | 359 | 1 | +285 | +1 | 100.0% |
-| 72 | MAIN | Main Street Capital | 2 | 25 | 347 | - | +275 | - | - |
-| 73 | TX | Ternium | 2 | 9 | 340 | 1 | +267 | +1 | 100.0% |
-| 45 | LULU | lululemon athletica | 4 | 10 | 291 | 1 | +246 | +3 | 300.0% |
-| 29 | RMD | ResMed | 5 | 22 | 228 | 1 | +199 | +4 | 400.0% |
-| 44 | JPM | JPMorgan Chase | 4 | 13 | 242 | 1 | +198 | +3 | 300.0% |
+| 81 | OSS | One Stop Systems | 2 | 4 | 737 | 1 | +656 | +1 | 100.0% |
+| 80 | MOVE | Movano | 2 | 11 | 717 | 1 | +637 | +1 | 100.0% |
+| 78 | RCAT | Red Cat Holdings | 2 | 101 | 675 | - | +597 | - | - |
+| 77 | FA | First Advantage | 2 | 3 | 660 | 1 | +583 | +1 | 100.0% |
+| 75 | OPEN | Opendoor | 2 | -6 | 577 | 1 | +502 | +1 | 100.0% |
+| 72 | LOVE | LoveSac | 2 | 24 | 557 | 1 | +485 | +1 | 100.0% |
+| 41 | CMBS | BlackRock Institutional Trust Company N.A. - BTC iShares CMBS ETF | 4 | 8 | 506 | 5 | +465 | -1 | -20.0% |
+| 70 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 2 | 9 | 518 | 1 | +448 | +1 | 100.0% |
+| 69 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 2 | 4 | 507 | 6 | +438 | -4 | -66.7% |
+| 35 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 5 | 52 | 466 | 1 | +431 | +4 | 400.0% |
+| 68 | TLH | BlackRock Institutional Trust Company N.A. - BTC iShares 10-20 Year Tr | 2 | 5 | 495 | 1 | +427 | +1 | 100.0% |
+| 67 | SCHD | Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF | 2 | 12 | 456 | 9 | +389 | -7 | -77.8% |
+| 66 | BB | BlackBerry | 2 | 11 | 412 | 1 | +346 | +1 | 100.0% |
+| 52 | CCC | Clarivate | 3 | 34 | 397 | 1 | +345 | +2 | 200.0% |
+| 64 | MAIN | Main Street Capital | 2 | 26 | 347 | - | +283 | - | - |
+| 30 | RMD | ResMed | 5 | 23 | 223 | 1 | +193 | +4 | 400.0% |
+| 60 | JPM | JPMorgan Chase | 2 | 8 | 237 | 2 | +177 | 0 | 0.0% |
+| 49 | DOW | Dow | 3 | 14 | 188 | 1 | +139 | +2 | 200.0% |
+| 59 | GM | General Motors | 2 | 7 | 195 | 1 | +136 | +1 | 100.0% |
+| 48 | CME | CME Group | 3 | 5 | 182 | 1 | +134 | +2 | 200.0% |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,31 +87,26 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 29 | RMD | ResMed | 5 | 22 | 228 | 1 | +199 | +4 | 400.0% |
-| 37 | SCHG | Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF | 5 | 8 | 512 | 1 | +475 | +4 | 400.0% |
-| 44 | JPM | JPMorgan Chase | 4 | 13 | 242 | 1 | +198 | +3 | 300.0% |
-| 45 | LULU | lululemon athletica | 4 | 10 | 291 | 1 | +246 | +3 | 300.0% |
-| 46 | CCC | Clarivate | 4 | 37 | 402 | 1 | +356 | +3 | 300.0% |
-| 49 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 4 | 49 | 470 | 1 | +421 | +3 | 300.0% |
-| 26 | RR | Richtech Robotics | 6 | 11 | 117 | 2 | +91 | +4 | 200.0% |
-| 58 | CME | CME Group | 3 | 5 | 188 | 1 | +130 | +2 | 200.0% |
-| 59 | DOW | Dow | 3 | 15 | 126 | 1 | +67 | +2 | 200.0% |
-| 61 | BB | BlackBerry | 3 | 20 | 134 | 1 | +73 | +2 | 200.0% |
-| 15 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 10 | 48 | 86 | 4 | +71 | +6 | 150.0% |
-| 28 | ES | Eversource Energy | 5 | 7 | 127 | 2 | +99 | +3 | 150.0% |
-| 34 | SMH | VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF | 5 | 29 | 136 | 2 | +102 | +3 | 150.0% |
-| 36 | CMBS | BlackRock Institutional Trust Company N.A. - BTC iShares CMBS ETF | 5 | 16 | 511 | 2 | +475 | +3 | 150.0% |
-| 14 | VTI | Vanguard Total Stock Market ETF | 10 | 175 | 68 | 5 | +54 | +5 | 100.0% |
-| 48 | SOXX | BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond | 4 | 14 | 137 | 2 | +89 | +2 | 100.0% |
-| 65 | GM | General Motors | 2 | 6 | 200 | 1 | +135 | +1 | 100.0% |
-| 73 | TX | Ternium | 2 | 9 | 340 | 1 | +267 | +1 | 100.0% |
-| 74 | TTM | Tata Motors | 2 | 4 | 359 | 1 | +285 | +1 | 100.0% |
-| 75 | BYD | Boyd Gaming | 2 | 5 | 415 | 1 | +340 | +1 | 100.0% |
-| 77 | TLH | BlackRock Institutional Trust Company N.A. - BTC iShares 10-20 Year Tr | 2 | 5 | 499 | 1 | +422 | +1 | 100.0% |
-| 78 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 2 | 9 | 524 | 1 | +446 | +1 | 100.0% |
-| 79 | LOVE | LoveSac | 2 | 24 | 564 | 1 | +485 | +1 | 100.0% |
-| 80 | CASH | Meta Financial Group | 2 | 4 | 140 | 1 | +60 | +1 | 100.0% |
-| 82 | OPEN | Opendoor | 2 | -6 | 585 | 1 | +503 | +1 | 100.0% |
-| 84 | FA | First Advantage | 2 | 3 | 668 | 1 | +584 | +1 | 100.0% |
-| 87 | MOVE | Movano | 2 | 12 | 727 | 1 | +640 | +1 | 100.0% |
-| 89 | OSS | One Stop Systems | 2 | 4 | 737 | 1 | +648 | +1 | 100.0% |
+| 29 | ES | Eversource Energy | 5 | 7 | 119 | 1 | +90 | +4 | 400.0% |
+| 30 | RMD | ResMed | 5 | 23 | 223 | 1 | +193 | +4 | 400.0% |
+| 34 | SMH | VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF | 5 | 29 | 126 | 1 | +92 | +4 | 400.0% |
+| 35 | VXUS | Vanguard Group, Inc. - Vanguard Total International Stock ETF | 5 | 52 | 466 | 1 | +431 | +4 | 400.0% |
+| 16 | SGOV | iShares Trust - iShares 0-3 Month Treasury Bond ETF | 9 | 40 | 85 | 2 | +69 | +7 | 350.0% |
+| 27 | RR | Richtech Robotics | 6 | 11 | 112 | 2 | +85 | +4 | 200.0% |
+| 48 | CME | CME Group | 3 | 5 | 182 | 1 | +134 | +2 | 200.0% |
+| 49 | DOW | Dow | 3 | 14 | 188 | 1 | +139 | +2 | 200.0% |
+| 52 | CCC | Clarivate | 3 | 34 | 397 | 1 | +345 | +2 | 200.0% |
+| 55 | APLD | Applied Blockchain | 3 | 102 | 143 | 1 | +88 | +2 | 200.0% |
+| 8 | VTI | Vanguard Total Stock Market ETF | 16 | 283 | 69 | 6 | +61 | +10 | 166.7% |
+| 26 | API | Agora.io | 6 | 8 | 88 | 3 | +62 | +3 | 100.0% |
+| 43 | CD | Chindata | 4 | 35 | 87 | 2 | +44 | +2 | 100.0% |
+| 59 | GM | General Motors | 2 | 7 | 195 | 1 | +136 | +1 | 100.0% |
+| 66 | BB | BlackBerry | 2 | 11 | 412 | 1 | +346 | +1 | 100.0% |
+| 68 | TLH | BlackRock Institutional Trust Company N.A. - BTC iShares 10-20 Year Tr | 2 | 5 | 495 | 1 | +427 | +1 | 100.0% |
+| 70 | SQQQ | ProShares Trust - ProShares UltraPro Short QQQ | 2 | 9 | 518 | 1 | +448 | +1 | 100.0% |
+| 72 | LOVE | LoveSac | 2 | 24 | 557 | 1 | +485 | +1 | 100.0% |
+| 73 | CASH | Meta Financial Group | 2 | 4 | 130 | 1 | +57 | +1 | 100.0% |
+| 75 | OPEN | Opendoor | 2 | -6 | 577 | 1 | +502 | +1 | 100.0% |
+| 77 | FA | First Advantage | 2 | 3 | 660 | 1 | +583 | +1 | 100.0% |
+| 80 | MOVE | Movano | 2 | 11 | 717 | 1 | +637 | +1 | 100.0% |
+| 81 | OSS | One Stop Systems | 2 | 4 | 737 | 1 | +656 | +1 | 100.0% |
