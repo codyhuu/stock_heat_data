@@ -1,6 +1,6 @@
 # 股票热度日报 - all-stocks
 
-- 抓取时间：`2026-12-14T15:46:38+00:00`
+- 抓取时间：`2026-12-14T16:24:16+00:00`
 - 收录数量：`100`
 - 预警阈值：mentions 增长大于等于 `100%`
 
@@ -8,76 +8,76 @@
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | NVDA | NVIDIA | 397 | 1432 | 1 | 109 | 0 | +288 | 264.2% |
-| 2 | MU | Micron Technology | 125 | 313 | 4 | 27 | +2 | +98 | 363.0% |
-| 3 | SPY | SPDR S&P 500 ETF Trust | 122 | 310 | 2 | 49 | -1 | +73 | 149.0% |
-| 4 | ORCL | Oracle | 53 | 99 | 5 | 19 | +1 | +34 | 178.9% |
-| 5 | QQQ | Invesco QQQ ETF | 36 | 85 | 3 | 40 | -2 | -4 | -10.0% |
-| 6 | AMD | AMD | 32 | 56 | 12 | 11 | +6 | +21 | 190.9% |
-| 7 | SNDK | Sandisk | 32 | 87 | 51 | 4 | +44 | +28 | 700.0% |
-| 8 | GOOG | Alphabet (Google) | 28 | 163 | 17 | 7 | +9 | +21 | 300.0% |
-| 9 | GOOGL | Alphabet (Google) | 27 | 142 | 29 | 5 | +20 | +22 | 440.0% |
-| 10 | NBIS | Nebius Group | 27 | 151 | 61 | 6 | +51 | +21 | 350.0% |
-| 11 | DTE | DTE Energy | 25 | 103 | 8 | 14 | -3 | +11 | 78.6% |
-| 12 | ASTS | AST SpaceMobile | 25 | 76 | 57 | 10 | +45 | +15 | 150.0% |
-| 13 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 24 | 66 | 47 | 4 | +34 | +20 | 500.0% |
-| 14 | RKLB | Rocket Lab USA | 21 | 65 | 37 | 13 | +23 | +8 | 61.5% |
-| 15 | ET | Energy Transfer Partners | 20 | 68 | 27 | 6 | +12 | +14 | 233.3% |
-| 16 | AM | Antero Midstream | 20 | 27 | 25 | 8 | +9 | +12 | 150.0% |
-| 17 | VOO | Vanguard S&P 500 ETF | 20 | 58 | 7 | 14 | -10 | +6 | 42.9% |
-| 18 | MSTR | MicroStrategy | 20 | 43 | 15 | 5 | -3 | +15 | 300.0% |
-| 19 | CD | Chindata | 19 | 38 | 58 | 3 | +39 | +16 | 533.3% |
-| 20 | AVGO | Broadcom | 17 | 39 | 63 | 3 | +43 | +14 | 466.7% |
+| 1 | NVDA | NVIDIA | 412 | 1482 | 1 | 107 | 0 | +305 | 285.0% |
+| 2 | MU | Micron Technology | 142 | 342 | 4 | 26 | +2 | +116 | 446.2% |
+| 3 | SPY | SPDR S&P 500 ETF Trust | 140 | 361 | 2 | 47 | -1 | +93 | 197.9% |
+| 4 | ORCL | Oracle | 58 | 122 | 5 | 20 | +1 | +38 | 190.0% |
+| 5 | QQQ | Invesco QQQ ETF | 40 | 86 | 3 | 37 | -2 | +3 | 8.1% |
+| 6 | AMD | AMD | 36 | 67 | 9 | 10 | +3 | +26 | 260.0% |
+| 7 | SNDK | Sandisk | 35 | 92 | 51 | 4 | +44 | +31 | 775.0% |
+| 8 | NBIS | Nebius Group | 31 | 159 | 60 | 6 | +52 | +25 | 416.7% |
+| 9 | GOOG | Alphabet (Google) | 29 | 167 | 16 | 7 | +7 | +22 | 314.3% |
+| 10 | GOOGL | Alphabet (Google) | 29 | 149 | 30 | 4 | +20 | +25 | 625.0% |
+| 11 | DTE | DTE Energy | 26 | 97 | 10 | 16 | -1 | +10 | 62.5% |
+| 12 | ASTS | AST SpaceMobile | 26 | 84 | 49 | 10 | +37 | +16 | 160.0% |
+| 13 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 24 | 67 | 45 | 4 | +32 | +20 | 500.0% |
+| 14 | ET | Energy Transfer Partners | 23 | 115 | 28 | 5 | +14 | +18 | 360.0% |
+| 15 | AM | Antero Midstream | 22 | 29 | 20 | 7 | +5 | +15 | 214.3% |
+| 16 | VOO | Vanguard S&P 500 ETF | 22 | 64 | 6 | 16 | -10 | +6 | 37.5% |
+| 17 | RKLB | Rocket Lab USA | 21 | 67 | 27 | 13 | +10 | +8 | 61.5% |
+| 18 | MSTR | MicroStrategy | 20 | 40 | 26 | 7 | +8 | +13 | 185.7% |
+| 19 | AVGO | Broadcom | 19 | 42 | 62 | 2 | +43 | +17 | 850.0% |
+| 20 | CD | Chindata | 19 | 44 | 59 | 4 | +39 | +15 | 375.0% |
 
 ## Mentions 增长最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 23 | CSV | Carriage Services | 14 | 16 | 468 | 1 | +445 | +13 | 1300.0% |
-| 30 | NFLX | Netflix | 9 | 24 | 107 | 1 | +77 | +8 | 800.0% |
-| 7 | SNDK | Sandisk | 32 | 87 | 51 | 4 | +44 | +28 | 700.0% |
-| 35 | GRPN | Groupon | 7 | 9 | 274 | 1 | +239 | +6 | 600.0% |
-| 19 | CD | Chindata | 19 | 38 | 58 | 3 | +39 | +16 | 533.3% |
-| 13 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 24 | 66 | 47 | 4 | +34 | +20 | 500.0% |
-| 40 | STX | Seagate Technology | 6 | 42 | 189 | 1 | +149 | +5 | 500.0% |
-| 43 | FOR | Forestar Group | 6 | 93 | 506 | 1 | +463 | +5 | 500.0% |
-| 45 | ONDS | Ondas Holdings | 6 | 12 | 585 | 1 | +540 | +5 | 500.0% |
-| 20 | AVGO | Broadcom | 17 | 39 | 63 | 3 | +43 | +14 | 466.7% |
-| 27 | META | Meta Platforms (Facebook) | 11 | 40 | 88 | 2 | +61 | +9 | 450.0% |
-| 9 | GOOGL | Alphabet (Google) | 27 | 142 | 29 | 5 | +20 | +22 | 440.0% |
-| 46 | COST | Costco | 5 | 10 | 111 | 1 | +65 | +4 | 400.0% |
-| 48 | VC | Visteon | 5 | 45 | 201 | 1 | +153 | +4 | 400.0% |
-| 49 | HBM | Hudbay Minerals | 5 | 57 | 313 | 1 | +264 | +4 | 400.0% |
-| 50 | PLTR | Palantir | 5 | 21 | 350 | 1 | +300 | +4 | 400.0% |
-| 51 | QTUM | ETF Series Solutions Trust - Defiance Quantum ETF | 5 | 27 | 353 | 1 | +302 | +4 | 400.0% |
-| 54 | IQMX | IQM Quantum Computers | 5 | 25 | 649 | 1 | +595 | +4 | 400.0% |
-| 2 | MU | Micron Technology | 125 | 313 | 4 | 27 | +2 | +98 | 363.0% |
-| 10 | NBIS | Nebius Group | 27 | 151 | 61 | 6 | +51 | +21 | 350.0% |
+| 26 | NFLX | Netflix | 14 | 33 | 107 | 1 | +81 | +13 | 1300.0% |
+| 27 | CSV | Carriage Services | 14 | 16 | 461 | 1 | +434 | +13 | 1300.0% |
+| 29 | META | Meta Platforms (Facebook) | 12 | 42 | 87 | 1 | +58 | +11 | 1100.0% |
+| 19 | AVGO | Broadcom | 19 | 42 | 62 | 2 | +43 | +17 | 850.0% |
+| 7 | SNDK | Sandisk | 35 | 92 | 51 | 4 | +44 | +31 | 775.0% |
+| 37 | GRPN | Groupon | 8 | 9 | 273 | 1 | +236 | +7 | 700.0% |
+| 10 | GOOGL | Alphabet (Google) | 29 | 149 | 30 | 4 | +20 | +25 | 625.0% |
+| 13 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 24 | 67 | 45 | 4 | +32 | +20 | 500.0% |
+| 42 | STX | Seagate Technology | 6 | 42 | 186 | 1 | +144 | +5 | 500.0% |
+| 44 | FOR | Forestar Group | 6 | 97 | 500 | 1 | +456 | +5 | 500.0% |
+| 46 | ONDS | Ondas Holdings | 6 | 11 | 585 | 1 | +539 | +5 | 500.0% |
+| 2 | MU | Micron Technology | 142 | 342 | 4 | 26 | +2 | +116 | 446.2% |
+| 8 | NBIS | Nebius Group | 31 | 159 | 60 | 6 | +52 | +25 | 416.7% |
+| 48 | COST | Costco | 5 | 10 | 110 | 1 | +62 | +4 | 400.0% |
+| 51 | VC | Visteon | 5 | 46 | 199 | 1 | +148 | +4 | 400.0% |
+| 52 | HBM | Hudbay Minerals | 5 | 58 | 308 | 1 | +256 | +4 | 400.0% |
+| 53 | PLTR | Palantir | 5 | 21 | 344 | 1 | +291 | +4 | 400.0% |
+| 54 | QTUM | ETF Series Solutions Trust - Defiance Quantum ETF | 5 | 32 | 347 | 1 | +293 | +4 | 400.0% |
+| 57 | IQMX | IQM Quantum Computers | 5 | 30 | 636 | 1 | +579 | +4 | 400.0% |
+| 20 | CD | Chindata | 19 | 44 | 59 | 4 | +39 | +15 | 375.0% |
 
 ## 排名上升最快
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 54 | IQMX | IQM Quantum Computers | 5 | 25 | 649 | 1 | +595 | +4 | 400.0% |
-| 66 | KDK | Kodiak AI | 4 | 9 | 657 | 1 | +591 | +3 | 300.0% |
-| 89 | AD | Array Digital Infrastructure | 3 | 8 | 674 | - | +585 | - | - |
-| 90 | PSQL | Pasqal Holding SA | 3 | 23 | 656 | 1 | +566 | +2 | 200.0% |
-| 45 | ONDS | Ondas Holdings | 6 | 12 | 585 | 1 | +540 | +5 | 500.0% |
-| 88 | LAES | SEALSQ | 3 | 8 | 623 | - | +535 | - | - |
-| 85 | RIVN | Rivian | 3 | 7 | 606 | - | +521 | - | - |
-| 53 | PL | Planet Labs | 5 | 10 | 558 | 4 | +505 | +1 | 25.0% |
-| 62 | RCAT | Red Cat Holdings | 4 | 5 | 553 | 2 | +491 | +2 | 100.0% |
-| 43 | FOR | Forestar Group | 6 | 93 | 506 | 1 | +463 | +5 | 500.0% |
-| 23 | CSV | Carriage Services | 14 | 16 | 468 | 1 | +445 | +13 | 1300.0% |
-| 84 | DNUT | Krispy Kreme | 3 | 9 | 494 | 1 | +410 | +2 | 200.0% |
-| 36 | GLD | SSgA SPDR Gold Shares | 7 | 12 | 390 | - | +354 | - | - |
-| 51 | QTUM | ETF Series Solutions Trust - Defiance Quantum ETF | 5 | 27 | 353 | 1 | +302 | +4 | 400.0% |
-| 50 | PLTR | Palantir | 5 | 21 | 350 | 1 | +300 | +4 | 400.0% |
-| 49 | HBM | Hudbay Minerals | 5 | 57 | 313 | 1 | +264 | +4 | 400.0% |
-| 80 | NET | Cloudflare | 3 | 9 | 328 | 1 | +248 | +2 | 200.0% |
-| 35 | GRPN | Groupon | 7 | 9 | 274 | 1 | +239 | +6 | 600.0% |
-| 79 | SNAP | Snap | 3 | 4 | 290 | - | +211 | - | - |
-| 78 | IBKR | Interactive Brokers | 3 | 4 | 272 | 1 | +194 | +2 | 200.0% |
+| 70 | AD | Array Digital Infrastructure | 4 | 10 | 674 | - | +604 | - | - |
+| 57 | IQMX | IQM Quantum Computers | 5 | 30 | 636 | 1 | +579 | +4 | 400.0% |
+| 71 | KDK | Kodiak AI | 4 | 10 | 644 | 1 | +573 | +3 | 300.0% |
+| 69 | USAR | USA Rare Earth | 4 | 11 | 635 | 1 | +566 | +3 | 300.0% |
+| 47 | LAES | SEALSQ | 6 | 12 | 610 | - | +563 | - | - |
+| 92 | PSQL | Pasqal Holding SA | 3 | 28 | 643 | 1 | +551 | +2 | 200.0% |
+| 46 | ONDS | Ondas Holdings | 6 | 11 | 585 | 1 | +539 | +5 | 500.0% |
+| 89 | RIVN | Rivian | 3 | 7 | 606 | - | +517 | - | - |
+| 65 | RCAT | Red Cat Holdings | 4 | 5 | 553 | 2 | +488 | +2 | 100.0% |
+| 44 | FOR | Forestar Group | 6 | 97 | 500 | 1 | +456 | +5 | 500.0% |
+| 27 | CSV | Carriage Services | 14 | 16 | 461 | 1 | +434 | +13 | 1300.0% |
+| 88 | DNUT | Krispy Kreme | 3 | 8 | 488 | 1 | +400 | +2 | 200.0% |
+| 33 | GLD | SSgA SPDR Gold Shares | 9 | 15 | 384 | - | +351 | - | - |
+| 54 | QTUM | ETF Series Solutions Trust - Defiance Quantum ETF | 5 | 32 | 347 | 1 | +293 | +4 | 400.0% |
+| 53 | PLTR | Palantir | 5 | 21 | 344 | 1 | +291 | +4 | 400.0% |
+| 62 | CPA | Copa Holdings | 4 | 5 | 321 | - | +259 | - | - |
+| 52 | HBM | Hudbay Minerals | 5 | 58 | 308 | 1 | +256 | +4 | 400.0% |
+| 85 | NET | Cloudflare | 3 | 9 | 322 | 1 | +237 | +2 | 200.0% |
+| 37 | GRPN | Groupon | 8 | 9 | 273 | 1 | +236 | +7 | 700.0% |
+| 84 | SNAP | Snap | 3 | 4 | 290 | - | +206 | - | - |
 
 ## 新上榜或缺少昨日排名
 
@@ -87,61 +87,66 @@ _暂无数据_
 
 | Rank | Ticker | Name | Mentions | Upvotes | Rank 24h Ago | Mentions 24h Ago | Rank Change | Mentions Change | Growth |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 23 | CSV | Carriage Services | 14 | 16 | 468 | 1 | +445 | +13 | 1300.0% |
-| 30 | NFLX | Netflix | 9 | 24 | 107 | 1 | +77 | +8 | 800.0% |
-| 7 | SNDK | Sandisk | 32 | 87 | 51 | 4 | +44 | +28 | 700.0% |
-| 35 | GRPN | Groupon | 7 | 9 | 274 | 1 | +239 | +6 | 600.0% |
-| 19 | CD | Chindata | 19 | 38 | 58 | 3 | +39 | +16 | 533.3% |
-| 13 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 24 | 66 | 47 | 4 | +34 | +20 | 500.0% |
-| 40 | STX | Seagate Technology | 6 | 42 | 189 | 1 | +149 | +5 | 500.0% |
-| 43 | FOR | Forestar Group | 6 | 93 | 506 | 1 | +463 | +5 | 500.0% |
-| 45 | ONDS | Ondas Holdings | 6 | 12 | 585 | 1 | +540 | +5 | 500.0% |
-| 20 | AVGO | Broadcom | 17 | 39 | 63 | 3 | +43 | +14 | 466.7% |
-| 27 | META | Meta Platforms (Facebook) | 11 | 40 | 88 | 2 | +61 | +9 | 450.0% |
-| 9 | GOOGL | Alphabet (Google) | 27 | 142 | 29 | 5 | +20 | +22 | 440.0% |
-| 46 | COST | Costco | 5 | 10 | 111 | 1 | +65 | +4 | 400.0% |
-| 48 | VC | Visteon | 5 | 45 | 201 | 1 | +153 | +4 | 400.0% |
-| 49 | HBM | Hudbay Minerals | 5 | 57 | 313 | 1 | +264 | +4 | 400.0% |
-| 50 | PLTR | Palantir | 5 | 21 | 350 | 1 | +300 | +4 | 400.0% |
-| 51 | QTUM | ETF Series Solutions Trust - Defiance Quantum ETF | 5 | 27 | 353 | 1 | +302 | +4 | 400.0% |
-| 54 | IQMX | IQM Quantum Computers | 5 | 25 | 649 | 1 | +595 | +4 | 400.0% |
-| 2 | MU | Micron Technology | 125 | 313 | 4 | 27 | +2 | +98 | 363.0% |
-| 10 | NBIS | Nebius Group | 27 | 151 | 61 | 6 | +51 | +21 | 350.0% |
-| 31 | ALL | Allstate | 9 | -22 | 52 | 2 | +21 | +7 | 350.0% |
-| 8 | GOOG | Alphabet (Google) | 28 | 163 | 17 | 7 | +9 | +21 | 300.0% |
-| 18 | MSTR | MicroStrategy | 20 | 43 | 15 | 5 | -3 | +15 | 300.0% |
-| 56 | GL | Globe Life | 4 | 257 | 143 | 1 | +87 | +3 | 300.0% |
-| 66 | KDK | Kodiak AI | 4 | 9 | 657 | 1 | +591 | +3 | 300.0% |
-| 1 | NVDA | NVIDIA | 397 | 1432 | 1 | 109 | 0 | +288 | 264.2% |
-| 15 | ET | Energy Transfer Partners | 20 | 68 | 27 | 6 | +12 | +14 | 233.3% |
-| 42 | OPEN | Opendoor | 6 | 72 | 84 | 2 | +42 | +4 | 200.0% |
-| 67 | BA | Boeing | 3 | 7 | 105 | 1 | +38 | +2 | 200.0% |
-| 68 | BP | BP | 3 | 46 | 116 | 1 | +48 | +2 | 200.0% |
-| 70 | GD | General Dynamics | 3 | 4 | 140 | 1 | +70 | +2 | 200.0% |
-| 71 | ICE | Intercontinental Exchange | 3 | 0 | 65 | 1 | -6 | +2 | 200.0% |
-| 72 | NKE | Nike | 3 | 4 | 158 | 1 | +86 | +2 | 200.0% |
-| 75 | SMCI | Supermicro | 3 | 113 | 205 | 1 | +130 | +2 | 200.0% |
-| 76 | DELL | Dell | 3 | 4 | 243 | 1 | +167 | +2 | 200.0% |
-| 77 | NYT | New York Times | 3 | 14 | 256 | 1 | +179 | +2 | 200.0% |
-| 78 | IBKR | Interactive Brokers | 3 | 4 | 272 | 1 | +194 | +2 | 200.0% |
-| 80 | NET | Cloudflare | 3 | 9 | 328 | 1 | +248 | +2 | 200.0% |
-| 82 | MAGA | ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF | 3 | -7 | 79 | 1 | -3 | +2 | 200.0% |
-| 84 | DNUT | Krispy Kreme | 3 | 9 | 494 | 1 | +410 | +2 | 200.0% |
-| 87 | LOT | Lotus Technology | 3 | 4 | 91 | 1 | +4 | +2 | 200.0% |
-| 90 | PSQL | Pasqal Holding SA | 3 | 23 | 656 | 1 | +566 | +2 | 200.0% |
-| 6 | AMD | AMD | 32 | 56 | 12 | 11 | +6 | +21 | 190.9% |
-| 24 | API | Agora.io | 14 | 29 | 60 | 5 | +36 | +9 | 180.0% |
-| 4 | ORCL | Oracle | 53 | 99 | 5 | 19 | +1 | +34 | 178.9% |
-| 12 | ASTS | AST SpaceMobile | 25 | 76 | 57 | 10 | +45 | +15 | 150.0% |
-| 16 | AM | Antero Midstream | 20 | 27 | 25 | 8 | +9 | +12 | 150.0% |
-| 3 | SPY | SPDR S&P 500 ETF Trust | 122 | 310 | 2 | 49 | -1 | +73 | 149.0% |
-| 44 | PR | Permian Resources | 6 | 7 | 89 | 3 | +45 | +3 | 100.0% |
-| 60 | BB | BlackBerry | 4 | 12 | 56 | 2 | -4 | +2 | 100.0% |
-| 62 | RCAT | Red Cat Holdings | 4 | 5 | 553 | 2 | +491 | +2 | 100.0% |
-| 65 | ASIC | Ategrity Specialty Insurance Company | 4 | 17 | 93 | 2 | +28 | +2 | 100.0% |
-| 91 | INTC | Intel | 2 | 3 | 100 | 1 | +9 | +1 | 100.0% |
-| 92 | IBM | IBM | 2 | 12 | 114 | 1 | +22 | +1 | 100.0% |
-| 94 | CL | Colgate-Palmolive | 2 | 2 | 134 | 1 | +40 | +1 | 100.0% |
-| 96 | HAS | Hasbro | 2 | 4 | 146 | 1 | +50 | +1 | 100.0% |
-| 99 | ASML | ASML | 2 | 6 | 195 | 1 | +96 | +1 | 100.0% |
-| 100 | DB | Deutsche Bank | 2 | 7 | 54 | 1 | -46 | +1 | 100.0% |
+| 26 | NFLX | Netflix | 14 | 33 | 107 | 1 | +81 | +13 | 1300.0% |
+| 27 | CSV | Carriage Services | 14 | 16 | 461 | 1 | +434 | +13 | 1300.0% |
+| 29 | META | Meta Platforms (Facebook) | 12 | 42 | 87 | 1 | +58 | +11 | 1100.0% |
+| 19 | AVGO | Broadcom | 19 | 42 | 62 | 2 | +43 | +17 | 850.0% |
+| 7 | SNDK | Sandisk | 35 | 92 | 51 | 4 | +44 | +31 | 775.0% |
+| 37 | GRPN | Groupon | 8 | 9 | 273 | 1 | +236 | +7 | 700.0% |
+| 10 | GOOGL | Alphabet (Google) | 29 | 149 | 30 | 4 | +20 | +25 | 625.0% |
+| 13 | SOXL | Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share | 24 | 67 | 45 | 4 | +32 | +20 | 500.0% |
+| 42 | STX | Seagate Technology | 6 | 42 | 186 | 1 | +144 | +5 | 500.0% |
+| 44 | FOR | Forestar Group | 6 | 97 | 500 | 1 | +456 | +5 | 500.0% |
+| 46 | ONDS | Ondas Holdings | 6 | 11 | 585 | 1 | +539 | +5 | 500.0% |
+| 2 | MU | Micron Technology | 142 | 342 | 4 | 26 | +2 | +116 | 446.2% |
+| 8 | NBIS | Nebius Group | 31 | 159 | 60 | 6 | +52 | +25 | 416.7% |
+| 48 | COST | Costco | 5 | 10 | 110 | 1 | +62 | +4 | 400.0% |
+| 51 | VC | Visteon | 5 | 46 | 199 | 1 | +148 | +4 | 400.0% |
+| 52 | HBM | Hudbay Minerals | 5 | 58 | 308 | 1 | +256 | +4 | 400.0% |
+| 53 | PLTR | Palantir | 5 | 21 | 344 | 1 | +291 | +4 | 400.0% |
+| 54 | QTUM | ETF Series Solutions Trust - Defiance Quantum ETF | 5 | 32 | 347 | 1 | +293 | +4 | 400.0% |
+| 57 | IQMX | IQM Quantum Computers | 5 | 30 | 636 | 1 | +579 | +4 | 400.0% |
+| 20 | CD | Chindata | 19 | 44 | 59 | 4 | +39 | +15 | 375.0% |
+| 14 | ET | Energy Transfer Partners | 23 | 115 | 28 | 5 | +14 | +18 | 360.0% |
+| 32 | ALL | Allstate | 9 | -35 | 52 | 2 | +20 | +7 | 350.0% |
+| 22 | MSFT | Microsoft | 17 | 22 | 18 | 4 | -4 | +13 | 325.0% |
+| 9 | GOOG | Alphabet (Google) | 29 | 167 | 16 | 7 | +7 | +22 | 314.3% |
+| 58 | BA | Boeing | 4 | 8 | 105 | 1 | +47 | +3 | 300.0% |
+| 69 | USAR | USA Rare Earth | 4 | 11 | 635 | 1 | +566 | +3 | 300.0% |
+| 71 | KDK | Kodiak AI | 4 | 10 | 644 | 1 | +573 | +3 | 300.0% |
+| 1 | NVDA | NVIDIA | 412 | 1482 | 1 | 107 | 0 | +305 | 285.0% |
+| 6 | AMD | AMD | 36 | 67 | 9 | 10 | +3 | +26 | 260.0% |
+| 15 | AM | Antero Midstream | 22 | 29 | 20 | 7 | +5 | +15 | 214.3% |
+| 41 | JPM | JPMorgan Chase | 6 | 7 | 42 | 2 | +1 | +4 | 200.0% |
+| 43 | OPEN | Opendoor | 6 | 74 | 82 | 2 | +39 | +4 | 200.0% |
+| 45 | PR | Permian Resources | 6 | 7 | 88 | 2 | +43 | +4 | 200.0% |
+| 72 | BP | BP | 3 | 46 | 115 | 1 | +43 | +2 | 200.0% |
+| 75 | GD | General Dynamics | 3 | 4 | 138 | 1 | +63 | +2 | 200.0% |
+| 76 | GL | Globe Life | 3 | 13 | 142 | 1 | +66 | +2 | 200.0% |
+| 77 | ICE | Intercontinental Exchange | 3 | 0 | 64 | 1 | -13 | +2 | 200.0% |
+| 78 | NKE | Nike | 3 | 4 | 157 | 1 | +79 | +2 | 200.0% |
+| 80 | SMCI | Supermicro | 3 | 121 | 203 | 1 | +123 | +2 | 200.0% |
+| 81 | DELL | Dell | 3 | 4 | 241 | 1 | +160 | +2 | 200.0% |
+| 82 | NYT | New York Times | 3 | 12 | 255 | 1 | +173 | +2 | 200.0% |
+| 83 | IBKR | Interactive Brokers | 3 | 4 | 271 | 1 | +188 | +2 | 200.0% |
+| 85 | NET | Cloudflare | 3 | 9 | 322 | 1 | +237 | +2 | 200.0% |
+| 87 | MAGA | ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF | 3 | -7 | 77 | 1 | -10 | +2 | 200.0% |
+| 88 | DNUT | Krispy Kreme | 3 | 8 | 488 | 1 | +400 | +2 | 200.0% |
+| 91 | LOT | Lotus Technology | 3 | 4 | 90 | 1 | -1 | +2 | 200.0% |
+| 92 | PSQL | Pasqal Holding SA | 3 | 28 | 643 | 1 | +551 | +2 | 200.0% |
+| 3 | SPY | SPDR S&P 500 ETF Trust | 140 | 361 | 2 | 47 | -1 | +93 | 197.9% |
+| 4 | ORCL | Oracle | 58 | 122 | 5 | 20 | +1 | +38 | 190.0% |
+| 18 | MSTR | MicroStrategy | 20 | 40 | 26 | 7 | +8 | +13 | 185.7% |
+| 36 | AMZN | Amazon | 8 | 128 | 40 | 3 | +4 | +5 | 166.7% |
+| 12 | ASTS | AST SpaceMobile | 26 | 84 | 49 | 10 | +37 | +16 | 160.0% |
+| 25 | API | Agora.io | 15 | 26 | 50 | 6 | +25 | +9 | 150.0% |
+| 21 | SPCX | SpaceX | 18 | 45 | 11 | 9 | -10 | +9 | 100.0% |
+| 38 | GME | GameStop | 8 | 19 | 48 | 4 | +10 | +4 | 100.0% |
+| 63 | BB | BlackBerry | 4 | 13 | 57 | 2 | -6 | +2 | 100.0% |
+| 65 | RCAT | Red Cat Holdings | 4 | 5 | 553 | 2 | +488 | +2 | 100.0% |
+| 68 | ASIC | Ategrity Specialty Insurance Company | 4 | 19 | 93 | 2 | +25 | +2 | 100.0% |
+| 93 | TSM | TSMC | 2 | 17 | 99 | 1 | +6 | +1 | 100.0% |
+| 94 | INTC | Intel | 2 | 3 | 100 | 1 | +6 | +1 | 100.0% |
+| 95 | IBM | IBM | 2 | 13 | 113 | 1 | +18 | +1 | 100.0% |
+| 97 | HAS | Hasbro | 2 | 4 | 145 | 1 | +48 | +1 | 100.0% |
+| 98 | PFG | Principal | 2 | 4 | 162 | 1 | +64 | +1 | 100.0% |
